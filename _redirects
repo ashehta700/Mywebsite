@@ -1,3 +1,6 @@
+# Old Netlify address -> custom domain (keeps old links working)
+https://ahmed-shehta.netlify.app/*            https://ahmedshehta.online/:splat  301!
+
 # Old CV links that Google still has indexed -> current CV
 /images/CV/*                                  /images/ahmed-shehta-cv.pdf  301
 /images/Ahmed%20Shehta%20--Technical%20Lead.pdf  /images/ahmed-shehta-cv.pdf  301

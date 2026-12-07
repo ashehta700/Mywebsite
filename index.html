@@ -61,7 +61,7 @@
           "knowsAbout": ["Artificial Intelligence", "Large Language Models (LLMs)", "Retrieval-Augmented Generation (RAG)", "AI Agents", "Natural Language Processing", "Speech Recognition (ASR) and Text-to-Speech", "Machine Learning", "Computer Vision", "YOLOv8", "OCR", "Vector Databases (Weaviate, pgvector)", "GeoAI", "Geographic Information Systems (GIS)", "Project Management", "Agile and Scrum", "Remote Sensing", "Python", "Django", "FastAPI", "PostgreSQL", "Docker", "Kubernetes", "Digital Transformation"],
           "knowsLanguage": ["Arabic", "English"],
           "url": "https://ahmedshehta.online/",
-          "image": "https://ahmedshehta.online/images/ahmed-shehta.jpg",
+          "image": {"@type": "ImageObject", "url": "https://ahmedshehta.online/images/ahmed-shehta.jpg", "width": 800, "height": 800, "caption": "Ahmed Shehta (أحمد شحته)"},
           "subjectOf": [
             {"@type": "NewsArticle", "url": "https://www.elwatannews.com/news/details/6499316", "publisher": {"@type": "Organization", "name": "El Watan News"}, "datePublished": "2023-03-30", "inLanguage": "ar"},
             {"@type": "NewsArticle", "url": "https://www.dostor.org/4344845", "publisher": {"@type": "Organization", "name": "Al-Dostor"}, "inLanguage": "ar"},
@@ -187,7 +187,7 @@
                     <div class="col-lg-8 text-center">
                         <!-- Profile Image -->
                         <div class="mb-4" data-aos="zoom-in" data-aos-duration="1000">
-                            <img loading="lazy" src="images/profile.png" alt="Ahmed Shehta" class="rounded-circle shadow-lg"
+                            <img src="images/ahmed-shehta.jpg" alt="Ahmed Shehta, Senior AI Engineer and Technical Project Lead" width="180" height="180" fetchpriority="high" class="rounded-circle shadow-lg"
                                 style="width: 180px; height: 180px; object-fit: cover; border: 4px solid #ffeb00;">
                         </div>
 

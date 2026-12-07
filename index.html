@@ -142,7 +142,6 @@
                     <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
                     <li class="nav-item"><a class="nav-link" href="#education">Resume</a></li>
                     <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-                    <li class="nav-item"><a class="nav-link" href="#ai">AI</a></li>
                     <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
                     <li class="nav-item"><a class="nav-link text-warning fw-bold" href="ghostshield/"><i class="fa-solid fa-shield-halved me-1"></i>GhostShield</a></li>
                     <li class="nav-item"><a class="nav-link" href="#certificates">Certificates</a></li>
@@ -575,46 +574,6 @@
             </div>
         </section>
 
-        <!-- SECTION: AI Expertise -->
-        <section id="ai" class="py-5" style="background-color: #1f1f1f;">
-            <div class="container">
-                <h2 class="display-5 fw-bold mb-3 text-center" data-aos="fade-up">AI Expertise</h2>
-                <p class="text-center text-secondary fs-5 mb-5" data-aos="fade-up">
-                    4+ years building AI across domains: large language models, RAG, AI agents, speech, computer vision and GeoAI.
-                </p>
-                <div class="row g-4" data-aos="fade-up">
-                    <div class="col-lg-3 col-md-6">
-                        <div class="h-100 p-4 rounded-4" style="background:#272727;border:1px solid #383838;">
-                            <h3 class="h5 fw-bold text-warning mb-2">AI Smart Archiving System</h3>
-                            <p class="text-light small mb-3">Intelligent retrieval over legacy document stores using OCR, LLMs and pgvector, so users can query archives in natural language.</p>
-                            <div class="text-secondary small">OCR · LLMs · pgvector</div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="h-100 p-4 rounded-4" style="background:#272727;border:1px solid #383838;">
-                            <h3 class="h5 fw-bold text-warning mb-2">Drive-Thru AI Agent</h3>
-                            <p class="text-light small mb-3">End-to-end voice ordering agent combining speech recognition (ASR), text-to-speech (TTS) and LLM orchestration, integrated with POS systems for retail automation.</p>
-                            <div class="text-secondary small">ASR · TTS · LLM agents</div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="h-100 p-4 rounded-4" style="background:#272727;border:1px solid #383838;">
-                            <h3 class="h5 fw-bold text-warning mb-2">Offline Enterprise RAG Chatbot (GOIEC)</h3>
-                            <p class="text-light small mb-3">Fully offline, privacy-focused assistant built with web scraping, Weaviate and local LLMs.</p>
-                            <div class="text-secondary small">RAG · Weaviate · Local LLMs</div>
-                        </div>
-                    </div>
-                    <div class="col-lg-3 col-md-6">
-                        <div class="h-100 p-4 rounded-4" style="background:#272727;border:1px solid #383838;">
-                            <h3 class="h5 fw-bold text-warning mb-2">AI Building Detection</h3>
-                            <p class="text-light small mb-3">Computer vision pipeline using YOLOv8 with GIS integration to extract urban features from aerial and satellite imagery.</p>
-                            <div class="text-secondary small">YOLOv8 · GeoAI · GIS</div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </section>
-
         <!-- SECTION: Projects -->
         <section id="projects" class="py-5"
             style="background: linear-gradient(135deg,#1a1a1a 0%,#272727 100%); padding-top: 80px;">
@@ -875,6 +834,66 @@
                                     <span class="badge bg-warning text-dark">Performance</span>
                                     <span class="badge bg-warning text-dark">Micro services</span>
                                     <span class="badge bg-warning text-dark">Swagger</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI project: Drive-Thru AI Agent -->
+                    <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-duration="800" data-aos-delay="0">
+                        <div class="project-card h-100">
+                            <div class="project-image d-flex align-items-center justify-content-center"
+                                style="height: 260px; background: linear-gradient(135deg, #2b2b2b, #1a1a1a);">
+                                <i class="fa-solid fa-headset text-warning" style="font-size: 5rem;" aria-hidden="true"></i>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">Drive-Thru AI Agent</h5>
+                                <p class="text-secondary small mb-3">End-to-end voice ordering agent that combines speech recognition, text-to-speech and LLM orchestration, integrated with POS systems to automate drive-thru orders.</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-warning text-dark">ASR</span>
+                                    <span class="badge bg-warning text-dark">TTS</span>
+                                    <span class="badge bg-warning text-dark">LLM Agents</span>
+                                    <span class="badge bg-warning text-dark">POS Integration</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI project: Offline Enterprise RAG Chatbot (GOIEC) -->
+                    <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-duration="800" data-aos-delay="100">
+                        <div class="project-card h-100">
+                            <div class="project-image d-flex align-items-center justify-content-center"
+                                style="height: 260px; background: linear-gradient(135deg, #2b2b2b, #1a1a1a);">
+                                <i class="fa-solid fa-comments text-warning" style="font-size: 5rem;" aria-hidden="true"></i>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">Offline Enterprise RAG Chatbot (GOIEC)</h5>
+                                <p class="text-secondary small mb-3">Fully offline, privacy-focused enterprise assistant built with web scraping, a Weaviate vector database and local LLMs.</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-warning text-dark">RAG</span>
+                                    <span class="badge bg-warning text-dark">Weaviate</span>
+                                    <span class="badge bg-warning text-dark">Local LLMs</span>
+                                    <span class="badge bg-warning text-dark">Web Scraping</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- AI project: AI Building Detection -->
+                    <div class="col-lg-4 col-md-6" data-aos="flip-left" data-aos-duration="800" data-aos-delay="200">
+                        <div class="project-card h-100">
+                            <div class="project-image d-flex align-items-center justify-content-center"
+                                style="height: 260px; background: linear-gradient(135deg, #2b2b2b, #1a1a1a);">
+                                <i class="fa-solid fa-satellite text-warning" style="font-size: 5rem;" aria-hidden="true"></i>
+                            </div>
+                            <div class="p-4">
+                                <h5 class="fw-bold mb-2">AI Building Detection</h5>
+                                <p class="text-secondary small mb-3">Computer vision pipeline using YOLOv8 with GIS integration to extract buildings and urban features from aerial and satellite imagery.</p>
+                                <div class="d-flex gap-2 flex-wrap">
+                                    <span class="badge bg-warning text-dark">YOLOv8</span>
+                                    <span class="badge bg-warning text-dark">Computer Vision</span>
+                                    <span class="badge bg-warning text-dark">GeoAI</span>
+                                    <span class="badge bg-warning text-dark">GIS</span>
                                 </div>
                             </div>
                         </div>

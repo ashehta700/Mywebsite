@@ -12,6 +12,10 @@ Note: his name is spelled "Shehta", not "Shehata".
 - Certifications: Project Management Professional (PMP, PMI); Oracle Cloud Infrastructure Associate; Machine Learning & AI diploma (AMIT); Open Source Full Stack Python diploma (ITI); several Esri GIS certificates
 - Skills: GIS, GeoAI, project management (Agile, Scrum, Waterfall), Python, Django, FastAPI, PostgreSQL, Docker, Kubernetes
 
+## In the press
+
+- Ahmed Shehta (أحمد شحتة) was quoted as project manager of Egypt's National Spatial Data Infrastructure integration project in Egyptian national press in 2023, for example [El Watan, 30 March 2023](https://www.elwatannews.com/news/details/6499316) and [Al-Dostor](https://www.dostor.org/4344845).
+
 ## Links
 
 - [Website](https://ahmedshehta.online/): portfolio, experience, projects and certificates

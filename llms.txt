@@ -1,14 +1,21 @@
 # Ahmed Shehta
 
-> Ahmed Shehta (Arabic: أحمد شحته) is a Technical AI Lead and PMP-certified GIS Project Manager based in Jeddah, Saudi Arabia. He has 4+ years of experience building AI, GeoAI and LLM solutions (OCR, semantic search, computer vision) and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
+> Ahmed Shehta (Arabic: أحمد شحته) is a Senior AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He has 4+ years of experience building AI across domains: LLMs and RAG, AI agents, speech (ASR/TTS), computer vision (YOLOv8), OCR and GeoAI, and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
 
 Note: his name is spelled "Shehta", not "Shehata".
 
+## AI work
+
+- AI Smart Archiving System: OCR + LLMs + pgvector for natural-language search over legacy documents
+- Drive-Thru AI Agent: ASR, TTS and LLM orchestration integrated with POS systems
+- Offline enterprise RAG chatbot (GOIEC): web scraping, Weaviate and local LLMs
+- AI Building Detection: YOLOv8 computer vision with GIS integration
+
 ## Profile
 
-- Current roles: Technical AI Lead (part-time) at Stadia; Technical Project Lead / Senior Software Engineer at GeoMakani, Jeddah, Saudi Arabia (since April 2025)
+- Current role: Technical Project Lead at GeoMakani, Jeddah, Saudi Arabia (since April 2025)
 - Previous roles: Project Manager at Alqotr Company, Riyadh (2025); Projects Manager, Project Manager & Scrum Master, and IT Manager & Full-Stack Developer at EDGE-Pro Company, Cairo (2022–2024); Systems Branch Officer at Air Force General Hospital, Cairo (2017–2020)
-- Education: Faculty of Computers and Information, Zagazig University; currently pursuing a Master's degree in GeoAI (GIS with AI) at Zagazig University
+- Education: Bachelor of Computer Science, Zagazig University (2017); Machine Learning & AI diploma, AMIT (2024); currently pursuing a Master's degree in GeoAI (GIS with AI) at Zagazig University
 - Certifications: Project Management Professional (PMP, PMI); Oracle Cloud Infrastructure Associate; Machine Learning & AI diploma (AMIT); Open Source Full Stack Python diploma (ITI); several Esri GIS certificates
 - Skills: AI, LLMs, RAG and semantic search, OCR, computer vision, machine learning, GIS, GeoAI, project management (Agile, Scrum, Waterfall), Python, Django, FastAPI, PostgreSQL, Docker, Kubernetes
 

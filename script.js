@@ -1,21 +1,31 @@
 // Initialize AOS (Animate On Scroll)
-AOS.init({
-    duration: 1000,
-    easing: 'ease-in-out',
-    once: false,
-    offset: 100
-});
+if (window.AOS) {
+    AOS.init({
+        duration: 1000,
+        easing: 'ease-in-out',
+        once: false,
+        offset: 100
+    });
+}
 
 // ===== Loader fade out =====
-window.addEventListener('load', function() {
+// Hide as soon as the HTML is ready instead of waiting for every image,
+// so visitors (and Google's page-speed checks) see content quickly.
+document.addEventListener('DOMContentLoaded', function() {
     const loader = document.querySelector('.loader');
     if (loader) {
         setTimeout(() => {
             loader.style.opacity = '0';
-            loader.style.transition = 'opacity 0.5s ease';
-            setTimeout(() => loader.style.display = 'none', 500);
-        }, 1000);
+            loader.style.transition = 'opacity 0.4s ease';
+            setTimeout(() => loader.style.display = 'none', 400);
+        }, 200);
     }
+});
+
+// ===== Footer year =====
+document.addEventListener('DOMContentLoaded', function() {
+    const year = document.getElementById('year');
+    if (year) year.textContent = new Date().getFullYear();
 });
 
 // ===== Parallax Effect =====

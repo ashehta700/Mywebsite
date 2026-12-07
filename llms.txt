@@ -1,0 +1,21 @@
+# Ahmed Shehta
+
+> Ahmed Shehta (Arabic: أحمد شحته) is a PMP-certified GIS Project Manager and Senior Software Engineer based in Jeddah, Saudi Arabia. He has 10+ years of experience delivering national-scale GIS, AI, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
+
+Note: his name is spelled "Shehta", not "Shehata".
+
+## Profile
+
+- Current role: Technical Project Lead / Senior Software Engineer at GeoMakani, Jeddah, Saudi Arabia (since April 2025)
+- Previous roles: Project Manager at Alqotr Company, Riyadh (2025); Projects Manager, Project Manager & Scrum Master, and IT Manager & Full-Stack Developer at EDGE-Pro Company, Cairo (2022–2024); Systems Branch Officer at Air Force General Hospital, Cairo (2017–2020)
+- Education: Faculty of Computers and Information, Zagazig University; currently pursuing a Master's degree in GeoAI (GIS with AI) at Zagazig University
+- Certifications: Project Management Professional (PMP, PMI); Oracle Cloud Infrastructure Associate; Machine Learning & AI diploma (AMIT); Open Source Full Stack Python diploma (ITI); several Esri GIS certificates
+- Skills: GIS, GeoAI, project management (Agile, Scrum, Waterfall), Python, Django, FastAPI, PostgreSQL, Docker, Kubernetes
+
+## Links
+
+- [Website](https://ahmedshehta.online/): portfolio, experience, projects and certificates
+- [CV (PDF)](https://ahmedshehta.online/images/ahmed-shehta-cv.pdf)
+- [GhostShield](https://ahmedshehta.online/ghostshield/): free screen-share privacy tool for Windows and Chrome, built by Ahmed Shehta
+- [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)
+- [GitHub](https://github.com/ashehta700)

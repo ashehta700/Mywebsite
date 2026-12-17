@@ -725,7 +725,7 @@ def about():
 </div></section>
 <section class="band"><div class="w"><h2>Experience</h2><div class="xp">{xp}</div></div></section>
 <section class="band" style="padding-top:0"><div class="w"><h2>Education</h2><div class="xp">{edu}</div></div></section>
-<section class="band" id="certificates" style="background:var(--paper)"><div class="w"><h2>Certificates and awards</h2><p class="mut">Tap a certificate to open it.</p><div class="certimgs">{certs}</div></div></section>
+<section class="band" id="certificates" style="background:var(--paper)"><div class="w"><h2>Certificates and awards</h2><p class="mut">Tap a certificate to open it.</p><div class="certimgs" id="certimgs">{certs}</div><button class="btn morebtn" type="button" data-more="certimgs">Show all certificates</button></div></section>
 <section class="band"><div class="w"><h2>Skills</h2><p class="lead" style="max-width:none">AI agents and LLM orchestration · RAG and vector databases (Weaviate, pgvector, FAISS) · OCR and Document AI · speech (ASR/TTS) · computer vision (YOLOv8) · GeoAI and GIS (ArcGIS Pro, QGIS, PostGIS) · Python, FastAPI, Django · Docker, Kubernetes, CI/CD · Agile, Scrum and PMP project delivery · Arabic and English.</p></div></section>
 ''' + footer()
     write("/about/", body)

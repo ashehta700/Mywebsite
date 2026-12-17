@@ -140,3 +140,6 @@ $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.c
 document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
   var t=b.textContent;(navigator.clipboard?navigator.clipboard.writeText(b.dataset.share):Promise.reject()).then(function(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t},2000)}).catch(function(){prompt('',b.dataset.share)})})});
 document.querySelectorAll('[data-dl]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','file_download',{file_name:'GhostShield_v2.3',link_url:a.href})})});
+
+// Mobile: "show all" buttons for long lists
+document.querySelectorAll('[data-more]').forEach(function(b){b.addEventListener('click',function(){var t=document.getElementById(b.dataset.more);if(t){t.classList.add('all');b.hidden=true}})});

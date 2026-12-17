@@ -104,7 +104,7 @@ const ro=new ResizeObserver(draw);ro.observe(svg);if(badge)badge.querySelector('
  new ResizeObserver(()=>requestAnimationFrame(build)).observe(document.body);addEventListener('load',build);build()})();
 // Live chat (Tawk.to): loaded after the first interaction or 6 s, so it never slows the first paint
 window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
-Tawk_API.customStyle={zIndex:8,visibility:{desktop:{position:AR?'bl':'br',xOffset:18,yOffset:18},mobile:{position:AR?'bl':'br',xOffset:10,yOffset:10}}};
+Tawk_API.customStyle={zIndex:1000,visibility:{desktop:{position:AR?'bl':'br',xOffset:18,yOffset:18},mobile:{position:AR?'bl':'br',xOffset:10,yOffset:10}}};
 // Tawk's own bubble stays hidden; the site's themed button opens the chat window instead
 const fab=$('.chatfab');
 let tk=null;function tawk(){if(tk)return tk;tk=new Promise(res=>{

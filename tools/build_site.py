@@ -28,6 +28,18 @@ WIKIDATA = "https://www.wikidata.org/wiki/Q142403529"
 YOUTUBE = "https://www.youtube.com/@ahmedshehta4089"
 CALENDLY = "https://calendly.com/ashehta700/30min"
 GH = GITHUB + "/"
+ICONS = {"linkedin": "M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z", "github": "M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12", "youtube": "M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z", "upwork": "M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z", "whatsapp": "M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z", "facebook": "M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z", "wikidata": "M0 4.583v14.833h.865V4.583zm1.788 0v14.833h2.653V4.583zm3.518 0v14.832H7.96V4.583zm3.547 0v14.834h.866V4.583zm1.789 0v14.833h.865V4.583zm1.759 0v14.834h2.653V4.583zm3.518 0v14.834h.923V4.583zm1.788 0v14.833h2.653V4.583zm3.64 0v14.834h.865V4.583zm1.788 0v14.834H24V4.583Z"}
+
+
+def icon(n, size=20):
+    return f'<svg viewBox="0 0 24 24" width="{size}" height="{size}" aria-hidden="true"><path fill="currentColor" d="{ICONS[n]}"/></svg>'
+
+
+SOCIAL = [("LinkedIn", "linkedin", LINKEDIN), ("GitHub", "github", GITHUB), ("YouTube", "youtube", YOUTUBE), ("Upwork", "upwork", UPWORK), ("Facebook", "facebook", FACEBOOK), ("Wikidata", "wikidata", WIKIDATA)]
+
+
+def social_icons():
+    return "".join(f'<a href="{u}" rel="me noopener" target="_blank" aria-label="{n}" title="{n}">{icon(i)}</a>' for n, i, u in SOCIAL)
 CV = "/images/ahmed-shehta-cv.pdf"
 PHOTO = "/images/ahmed-shehta.jpg"
 OG = "/images/og-image.jpg"
@@ -193,16 +205,16 @@ CASES = [
 ]
 
 OTHER = [
-    ("AI Teacher-Student Platform", "Adaptive learning web app with an AI chatbot, placement test and quizzes, used by Menoufia University students.", "ai", "Django · LLM", [("GitHub", GH + "AI-Teacher-Student")]),
-    ("Street Object Detection & GeoMapping", "Detects buildings, doors and windows in 360° street images and places them on the map as GeoJSON.", "ai geo", "Computer vision · GeoPandas", [("Video", "https://www.youtube.com/watch?v=xlk15hcf8Oo"), ("GitHub", GH + "street-object-detection")]),
-    ("Real Estate Price Prediction (Egypt)", "Scrapes property listings, adds distances to roads and services with PostGIS, and predicts apartment prices.", "ai geo", "Python · ML · PostGIS", [("GitHub", GH + "Real-Estate-Price-Prediction")]),
-    ("GhostShield v2.3 Pro", "Free screen-share privacy tool that hides private windows on Zoom, Meet and Teams.", "tool", "C# · Chrome extension", [("Download", "/ghostshield/"), ("GitHub", GH + "GhostShield")]),
-    ("GIS Data Downloader v5.0", "Draw an area and download buildings, roads and more from Microsoft and OpenStreetMap as GeoJSON, Shapefile or CSV.", "geo tool", "Python · Streamlit", [("Video", "https://www.youtube.com/watch?v=vjLw6d8sPtA"), ("GitHub", GH + "Professional-GIS-Data-Downloader")]),
-    ("Secure Reports Archive", "Arabic and English report library with full-text search and protected PDF viewing through signed, expiring links.", "tool", "Django · SQL Server", [("GitHub", GH + "Archieving-app")]),
-    ("Daily Tasks Survey Application", "Task and progress tracking for surveying teams with live GPS and maps.", "geo", "Django · PostgreSQL", []),
-    ("Pet Clinic Mobile App", "A smart mobile app for a veterinary clinic, shown in a video demo.", "tool", "Mobile", [("Video", "https://www.youtube.com/watch?v=cgvHUnHad2A")]),
-    ("PostgreSQL Auto Backup Tool", "Windows app that schedules and automates PostgreSQL backups.", "tool", "Python · Tkinter", [("GitHub", GH + "postgresql-auto-backup-tool")]),
-    ("FastAPI Backend Platform", "Production FastAPI service with Docker and GitHub Actions pipelines.", "tool", "FastAPI · Docker", [("GitHub", GH + "Website-backend-FastAPI")]),
+    ("AI Teacher-Student Platform", "Adaptive learning for Menoufia University students: a placement test puts each student on one of 2 learning paths, every module ends with a quiz, and an AI chatbot answers questions at any step.", "ai", "Django · LLM chatbot", [("GitHub", GH + "AI-Teacher-Student")], "ai-teacher-student-platform"),
+    ("Street Object Detection & GeoMapping", "Detects buildings, doors and windows in 360° street images and converts each detection to real UTM coordinates using the camera's GPS, heading and pitch, exported as GeoJSON.", "ai geo", "Computer vision · GeoPandas", [("Video", "https://www.youtube.com/watch?v=xlk15hcf8Oo"), ("GitHub", GH + "street-object-detection")], "street-object-detection"),
+    ("GIS Data Downloader v5.0", "Draw an area or upload a shapefile and download 7 open data layers (Microsoft buildings, OpenStreetMap roads, buildings, waterways, parks, amenities, Natural Earth) in 3 formats. Its demo is the most watched video on my channel.", "geo tool", "Python · Streamlit", [("Video", "https://www.youtube.com/watch?v=vjLw6d8sPtA"), ("GitHub", GH + "Professional-GIS-Data-Downloader")], "gis-data-downloader"),
+    ("GhostShield v2.3 Pro", "Free 230 KB privacy tool: your chats stay readable to you and show as solid black to Zoom, Meet and Teams viewers. Works with 9+ chat apps.", "tool", "Windows · Chrome extension", [("Download", "/ghostshield/"), ("GitHub", GH + "GhostShield")], "ghostshield"),
+    ("Real Estate Price Prediction (Egypt)", "Scrapes apartment listings from 5 Egyptian property sites, measures distances to roads, ATMs and hospitals with PostGIS, and trains a model to predict prices.", "ai geo", "Python · ML · PostGIS", [("GitHub", GH + "Real-Estate-Price-Prediction")], None),
+    ("Secure Reports Archive", "Arabic and English report library with full-text search, filters by company, type, year and author, and PDFs viewed only through signed, expiring links.", "tool", "Django · SQL Server", [("GitHub", GH + "Archieving-app")], None),
+    ("Daily Tasks Survey Application", "Task and progress tracking for field surveying teams, with live GPS positions on a map.", "geo", "Django · PostgreSQL", [], "daily-tasks-survey"),
+    ("PostgreSQL Auto Backup Tool", "Windows desktop app that schedules PostgreSQL backups with Windows Task Scheduler, no command line needed.", "tool", "Python · Tkinter", [("GitHub", GH + "postgresql-auto-backup-tool")], "postgresql-auto-backup"),
+    ("FastAPI Backend Platform", "Production FastAPI backend for a company website (news, media, content APIs), deployed with Docker and GitHub Actions.", "tool", "FastAPI · Docker", [("GitHub", GH + "Website-backend-FastAPI")], "fastapi-backend"),
+    ("Pet Clinic Mobile App", "A smart mobile app for a veterinary clinic, shown in a video demo.", "tool", "Mobile", [("Video", "https://www.youtube.com/watch?v=cgvHUnHad2A")], "yt:cgvHUnHad2A"),
 ]
 
 SERVICES = [
@@ -218,7 +230,7 @@ SERVICES = [
 XP = [
     ("04/2025 – Present", "Technical Project Lead | Senior Software Engineer", "GeoMakani · Jeddah, Saudi Arabia", ["Built a smart archiving system using OCR, LLMs and large-scale data compression.", "Designed and optimised modular APIs (Django, FastAPI, Flask).", "Built a geoportal and website with advanced GIS features.", "Deployed on-premise with Docker, Kubernetes and CI/CD."]),
     ("01/2025 – 03/2025", "Project Manager", "Alqotr Company · Riyadh, Saudi Arabia", ["Directed digital transformation and GIS-based national projects.", "Ensured compliance with Saudi government standards.", "Led large teams for digitisation and field data collection."]),
-    ("01/2024 – 12/2024", "Projects Manager", "EDGE-Pro Company · New Cairo, Egypt", ["Oversaw four national projects across Egypt and Saudi Arabia (e-government, GIS).", "Led the project manager group in Egypt and coordinated remote teams in Saudi Arabia."]),
+    ("01/2024 – 12/2024", "Project Manager", "EDGE-Pro Company · New Cairo, Egypt", ["Oversaw four national projects across Egypt and Saudi Arabia (e-government, GIS).", "Led the project manager group in Egypt and coordinated remote teams in Saudi Arabia."]),
     ("01/2022 – 12/2023", "Project Manager & Scrum Master", "EDGE-Pro Company · Cairo, Egypt", ["Delivered Egypt's National Spatial Data Infrastructure (NSDI) portal.", "Coordinated government entities, consultants and technical teams.", "Ran Agile sprints and backlogs for the software team."]),
     ("01/2022 – 12/2023", "IT Manager & Full-Stack Developer", "NSDI Project · EDGE-Pro Company, Cairo", ["Headed IT operations for the NSDI project.", "Built full-stack applications with Django.", "Managed inter-governmental integrations with strict firewall and VPN policies."]),
     ("11/2017 – 03/2020", "Systems Branch Officer (Reservist)", "Air Force General Hospital · Cairo, Egypt", ["Led the computer science department and technical support.", "Developed internal web and desktop applications for hospital systems."]),
@@ -250,11 +262,11 @@ FAQ = [
     ("What is Ahmed Shehta working on now?", "He is building an agentic ERP for a holding group, where AI agents support everyone from the board of directors to each employee across its companies."),
     ("What national projects has he worked on?", "He was project manager and Scrum Master for Egypt's National Spatial Data Infrastructure (NSDI) portal, and has led national e-government, GIS and digitisation projects in Egypt and Saudi Arabia."),
     ("Is his name spelled Shehta or Shehata?", "Shehta. His name is Ahmed Shehta (أحمد شحته). He is a different person from others named Ahmed Shehata."),
-    ("How can I work with Ahmed Shehta?", "Send a message through the contact form on ahmedshehta.online or reach him on WhatsApp or LinkedIn. He works with teams in Saudi Arabia, the GCC and Egypt."),
+    ("How can I work with Ahmed Shehta?", "Book a 30-minute call on Calendly, send a message through the contact form on ahmedshehta.online, or reach him on WhatsApp or LinkedIn. He works with teams in Saudi Arabia, the GCC and Egypt."),
 ]
 
 NAV = [("Work", "/projects/"), ("Services", "/services/"), ("About", "/about/"), ("Press", "/press/"), ("GhostShield", "/ghostshield/")]
-NAV_AR = [("الأعمال", "/ar/#work"), ("الخدمات", "/ar/#services"), ("المسيرة", "/ar/#journey"), ("في الإعلام", "/ar/#press"), ("GhostShield", "/ghostshield/")]
+NAV_AR = [("الأعمال", "/ar/#work"), ("الخدمات", "/ar/#services"), ("المسيرة", "/ar/#journey"), ("في الإعلام", "/ar/#press"), ("GhostShield", "/ar/ghostshield/")]
 
 
 # ---------------------------------------------------------------- layout
@@ -318,7 +330,7 @@ def header(active, lang="en"):
  <a class="brand" href="{home}"><img class="lg" src="/assets/img/logo-dark.png" alt="" width="31" height="34">{'أحمد شحته' if lang == 'ar' else 'Ahmed Shehta'}</a>
  <nav aria-label="Main">{links}</nav>
  {other}
- <a class="btn p" href="{CALENDLY}" rel="noopener">{cta}</a>
+ <a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">{cta}</a>
 </div></header>
 <main id="main">
 '''
@@ -328,7 +340,7 @@ def footer(lang="en"):
     ar = lang == "ar"
     return f'''</main>
 <footer><span style="display:flex;gap:10px;align-items:center"><img src="/assets/img/logo-dark.png" alt="" width="22" height="24">© 2026 Ahmed Shehta · أحمد شحته</span>
-<span style="display:flex;gap:14px;flex-wrap:wrap"><a href="{LINKEDIN}" rel="me noopener">LinkedIn</a><a href="{GITHUB}" rel="me noopener">GitHub</a><a href="{YOUTUBE}" rel="me noopener">YouTube</a><a href="{FACEBOOK}" rel="me noopener">Facebook</a><a href="{UPWORK}" rel="me noopener">Upwork</a><a href="{CV}">{'السيرة الذاتية' if ar else 'CV (PDF)'}</a></span>
+<span class="ficons">{social_icons()}<a href="{CV}">{'السيرة الذاتية' if ar else 'CV (PDF)'}</a></span>
 <span class="coord">{'جدة، المملكة العربية السعودية' if ar else 'Jeddah, Saudi Arabia'}</span></footer>
 <script src="/assets/site.js?v={ASSET_V}" defer></script>
 </body>
@@ -343,8 +355,8 @@ def contact(lang="en"):
  <div class="w cgrid">
   <div><h2>{t("Have a project that needs AI to actually ship?", "لديك مشروع يحتاج ذكاءً اصطناعيًا يعمل فعلًا؟")}</h2>
    <p class="lead">{t("Book a 30-minute call, send a message, or reach me on WhatsApp.", "احجز مكالمة لمدة 30 دقيقة، أو أرسل رسالة، أو تواصل عبر واتساب.")}</p>
-   <div class="cta" style="margin-bottom:0"><a class="btn p" href="{CALENDLY}" rel="noopener">{t("Book a 30-min call", "احجز مكالمة (30 دقيقة)")}</a><a class="btn" href="{WHATSAPP}" rel="noopener">{t("WhatsApp", "واتساب")}</a><a class="btn" href="{CV}">{t("Download CV", "السيرة الذاتية")}</a></div>
-   <div class="cways"><a href="{LINKEDIN}" rel="me noopener">LinkedIn</a><a href="{GITHUB}" rel="me noopener">GitHub</a><a href="{YOUTUBE}" rel="me noopener">YouTube</a><a href="{UPWORK}" rel="me noopener">Upwork</a></div>
+   <div class="cta" style="margin-bottom:0"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">{t("Book a 30-min call", "احجز مكالمة (30 دقيقة)")}</a><a class="btn" href="{WHATSAPP}" target="_blank" rel="noopener">{icon("whatsapp", 18)}{t("WhatsApp", "واتساب")}</a><button class="btn" type="button" data-chat>{t("Live chat", "محادثة مباشرة")}</button><a class="btn" href="{CV}">{t("Download CV", "السيرة الذاتية")}</a></div>
+   <div class="cways">{social_icons()}</div>
   </div>
   <form class="cform" id="cf" aria-label="{t('Contact form', 'نموذج التواصل')}" novalidate>
    <input id="cn" name="name" autocomplete="name" placeholder="{t('Your name', 'الاسم')}" aria-label="{t('Your name', 'الاسم')}">
@@ -360,7 +372,8 @@ def contact(lang="en"):
 
 
 def case_card(c, ar=False):
-    tags = "".join(f"<span>{e(t)}</span>" for t in c["tags"])
+    tr = {"In progress": "قيد التنفيذ", "Live demo": "تجربة مباشرة", "National scale": "مشروع وطني", "AI agents": "وكلاء AI", "Semantic search": "بحث دلالي", "Local LLMs": "نماذج محلية", "Automation": "أتمتة", "OGC services": "خدمات OGC", "LLM orchestration": "تنسيق النماذج اللغوية"}
+    tags = "".join(f"<span>{e(tr.get(t, t) if ar else t)}</span>" for t in c["tags"])
     vis = f'<div class="vis"><img src="/assets/img/projects/{c["shot"][0]}.webp" alt="" loading="lazy"></div>' if c["shot"] and c["slug"] != "nsdi-geo-portal" else f'<div class="vis" data-vis="{c["vis"]}" aria-hidden="true"></div>'
     title, short = (c["ar"] if ar else (c["title"], c["short"]))
     more = []
@@ -370,18 +383,28 @@ def case_card(c, ar=False):
         more.append("تجربة مباشرة" if ar else "Live demo")
     if any(n == "GitHub" for n, _ in c["links"]):
         more.append("GitHub")
-    extra = " · ".join(more) or (e(c["tags"][0]))
+    extra = " · ".join(more)
     go = "دراسة الحالة (بالإنجليزية) ←" if ar else "Case study →"
     lang = ' hreflang="en"' if ar else ""
     return f'''<article class="case{' big' if c.get('big') else ''}">{vis}<div><h3><a href="/projects/{c['slug']}/"{lang}>{e(title)}</a></h3><p class="mut" style="margin-bottom:12px">{e(short)}</p><div class="tags">{tags}</div></div><div class="res"><span>{extra}</span><b>{go}</b></div></article>'''
 
 
 def link_btns(links):
-    return "".join(f'<a href="{u}"{" rel=\"noopener\"" if u.startswith("http") else ""}>{e(n)}</a>' for n, u in links)
+    return "".join(f'<a href="{u}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{e(n)}</a>' for n, u in links)
 
 
 def other_list():
-    return "".join(f'<li data-c="{c}"><b>{e(n)}</b><span>{e(d)}</span><em><i>{e(t)}</i>{f'<div>{link_btns(l)}</div>' if l else ''}</em></li>' for n, d, c, t, l in OTHER)
+    rows = []
+    for n, d, c, t, l, img in OTHER:
+        if img and img.startswith("yt:"):
+            th = f'<img src="https://i.ytimg.com/vi/{img[3:]}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">'
+        elif img:
+            th = f'<img src="/assets/img/projects/{img}.webp" alt="" loading="lazy">'
+        else:
+            th = f'<span class="ph-ic" aria-hidden="true">{e(t.split(" · ")[0])}</span>'
+        links = f'<div class="lk">{link_btns(l)}</div>' if l else ""
+        rows.append(f'<li data-c="{c}"><div class="th">{th}</div><div class="bd"><b>{e(n)}</b><p>{e(d)}</p><small>{e(t)}</small>{links}</div></li>')
+    return "".join(rows)
 
 
 FILTERS = '<div class="filt" id="filt" role="group" aria-label="Filter projects"><button aria-pressed="true" data-f="all">All</button><button aria-pressed="false" data-f="ai">AI</button><button aria-pressed="false" data-f="geo">GIS &amp; GeoAI</button><button aria-pressed="false" data-f="tool">Tools</button></div>'
@@ -404,19 +427,19 @@ def stats(ar=False):
 
 def press_block(ar=False):
     t = (lambda en, a: a if ar else en)
-    cov = "".join(f'<a href="{u}" rel="noopener"><b>{e(n_ar if ar else n)}</b><small>{e(d_ar if ar else d)}</small><span lang="ar">{e(h)}</span></a>' for n, d, u, h, n_ar, d_ar in PRESS)
+    heads = "".join(f'''<a class="qcard" href="{u}" target="_blank" rel="noopener"><span class="qm" aria-hidden="true">“</span><q lang="ar" dir="rtl">{e(h)}</q><span class="src"><b>{e(n_ar if ar else n)}</b> · {e(d_ar if ar else d)} · {t("headline", "عنوان الخبر")}</span></a>''' for n, d, u, h, n_ar, d_ar in PRESS if n != "Al-Dostor")
     return f'''<section class="band" id="press"><div class="w">
  <h2>{t("In the press", "في الإعلام")}</h2>
  <p class="mut">{t("Egyptian national press, 2023: university students visiting the National Spatial Data Infrastructure centre, where Ahmed was the project manager.", "الصحافة المصرية، 2023: زيارات طلاب الجامعات لمركز البنية المعلوماتية المكانية، حيث كان أحمد مديرًا للمشروع.")}</p>
- <div class="pgrid">
-  <figure class="pbig"><picture><source srcset="/assets/img/press-nsdi-students-briefing.webp" type="image/webp"><img src="/assets/img/press-nsdi-students-briefing.jpg" alt="{t('Ahmed Shehta briefing university students at the national spatial data infrastructure centre', 'أحمد شحته يشرح منظومة البيانات المكانية لطلاب الجامعات')}" width="779" height="440" loading="lazy"></picture><figcaption>{t("Briefing university students on the national spatial data platform, 2023", "شرح المنصة الوطنية للبيانات المكانية لطلاب الجامعات، 2023")}</figcaption></figure>
-  <div class="pside">
-   <figure><picture><source srcset="/assets/img/press-nsdi-operations-centre.webp" type="image/webp"><img src="/assets/img/press-nsdi-operations-centre.jpg" alt="{t('Ahmed Shehta at the spatial data infrastructure operations centre', 'أحمد شحته في مركز عمليات البنية المعلوماتية المكانية')}" width="600" height="400" loading="lazy"></picture><figcaption>{t("At the NSDI operations centre", "في مركز عمليات البنية المعلوماتية المكانية")}</figcaption></figure>
-   <blockquote dir="rtl" lang="ar">«المشروع يستهدف ترشيد أوجه الإنفاق الحكومي»<cite>المهندس أحمد شحتة، مدير المشروع · <a href="https://www.dostor.org/4344845" rel="noopener">الدستور</a></cite></blockquote>
-  </div>
+ <div class="qhero">
+  <figure><picture><source srcset="/assets/img/press-nsdi-students-briefing.webp" type="image/webp"><img src="/assets/img/press-nsdi-students-briefing.jpg" alt="{t('Ahmed Shehta briefing university students at the national spatial data infrastructure centre', 'أحمد شحته يشرح منظومة البيانات المكانية لطلاب الجامعات')}" width="779" height="440" loading="lazy"></picture></figure>
+  <blockquote dir="rtl" lang="ar"><span class="qm" aria-hidden="true">“</span>المشروع يستهدف ترشيد أوجه الإنفاق الحكومي<cite>المهندس أحمد شحتة، مدير المشروع · <a href="https://www.dostor.org/4344845" target="_blank" rel="noopener">الدستور، 2023</a></cite></blockquote>
  </div>
- <div class="press">{cov}</div>
- <div class="refs"><a class="btn" href="/press/">{t("Press kit", "الملف الصحفي (بالإنجليزية)")}</a><a class="btn" href="{WIKIDATA}" rel="me noopener">{t("Wikidata profile", "الملف على ويكي بيانات")}</a><a class="btn" href="{YOUTUBE}" rel="me noopener">{t("YouTube demos", "فيديوهات المشاريع على يوتيوب")}</a></div>
+ <div class="qgrid">
+  {heads}
+  <figure class="qphoto"><picture><source srcset="/assets/img/press-nsdi-operations-centre.webp" type="image/webp"><img src="/assets/img/press-nsdi-operations-centre.jpg" alt="{t('Ahmed Shehta at the spatial data infrastructure operations centre', 'أحمد شحته في مركز عمليات البنية المعلوماتية المكانية')}" width="600" height="400" loading="lazy"></picture><figcaption>{t("At the NSDI operations centre, 2023", "في مركز عمليات البنية المعلوماتية المكانية، 2023")}</figcaption></figure>
+ </div>
+ <div class="refs"><a class="btn" href="/press/">{t("Press kit", "الملف الصحفي (بالإنجليزية)")}</a><a class="btn" href="{WIKIDATA}" target="_blank" rel="me noopener">{icon("wikidata", 17)}{t("Wikidata profile", "الملف على ويكي بيانات")}</a><a class="btn" href="{YOUTUBE}" target="_blank" rel="me noopener">{icon("youtube", 17)}{t("YouTube demos", "فيديوهات المشاريع")}</a></div>
 </div></section>
 '''
 
@@ -439,12 +462,13 @@ def home():
    <div class="kick"><b></b>Now building an agentic ERP · open to AI projects</div>
    <h1>I build AI that <mark>runs real organisations.</mark></h1>
    <p class="lead"><strong>Ahmed Shehta</strong> is an AI Engineer and PMP-certified Technical Project Lead building agentic systems, Document AI and GeoAI for holding groups, enterprises and national-scale government projects. From the boardroom to the last employee.</p>
-   <div class="cta"><a class="btn p" href="{CALENDLY}" rel="noopener">Book a 30-min call</a><a class="btn" href="/projects/">See the work</a><a class="btn" href="#ask">Ask my AI</a></div>
+   <div class="cta"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">Book a 30-min call</a><a class="btn" href="/projects/">See the work</a><a class="btn" href="#ask">Ask my AI</a></div>
    {stats()}
+   <ul class="focus" aria-label="Focus areas">{"".join(f"<li>{x}</li>" for x in ["Agentic ERP", "AI agents", "Document AI", "Arabic LLMs", "Private RAG", "Voice agents", "GeoAI", "AI delivery (PMP)"])}</ul>
   </div>
   <div class="card">
    <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
-   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="Ahmed Shehta, AI Engineer and Technical Project Lead" width="620" height="826" fetchpriority="high"></picture><span class="pin">Jeddah, Saudi Arabia</span></div>
+   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta-portrait.webp" type="image/webp"><img src="{PHOTO}" alt="Ahmed Shehta, AI Engineer and Technical Project Lead" width="620" height="826" fetchpriority="high"></picture><span class="pin">Jeddah, Saudi Arabia</span></div>
    <div class="meta">
     <div class="nm">Ahmed Shehta</div><div class="ar" lang="ar">أحمد شحته</div>
     <div class="rl">AI Engineer · Technical Project Lead (PMP) · GeoAI</div>
@@ -454,9 +478,6 @@ def home():
  </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div>
- {"".join(f"<span>{x}</span>" for x in ["Agentic ERP", "AI agents", "Document AI", "Arabic LLMs", "Private RAG", "Voice agents", "GeoAI", "AI delivery (PMP)"])}
-</div></div>
 
 <section class="band" id="work"><div class="w">
  <h2>Selected work</h2>
@@ -472,7 +493,8 @@ def home():
 <section class="band ask" id="ask"><div class="w agrid">
  <div>
   <h2>Don't read my CV. <mark>Ask it.</mark></h2>
-  <p class="lead">Ask about my projects, experience or services. The assistant answers from what is on this site, and you can leave your email to talk to me directly.</p>
+  <p class="lead">Get instant answers about my projects, experience and services here, or open the live chat to message me directly. I reply as soon as I can.</p>
+  <div class="cta"><button class="btn p" type="button" data-chat>Chat with me live</button><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">Book a 30-min call</a></div>
  </div>
  <div class="console" role="region" aria-label="Ask my AI">
   <div class="top"><i></i><i></i><i></i></div>
@@ -487,7 +509,7 @@ def home():
  <h2>How I can help</h2>
  <p class="mut">For government entities, enterprises and holding groups who need AI delivered, not just prototyped.</p>
  <div class="sgrid">{svc}</div>
- <div class="cta" style="margin-bottom:0"><a class="btn p" href="/services/">All services</a><a class="btn" href="{CALENDLY}" rel="noopener">Book a call</a></div>
+ <div class="cta" style="margin-bottom:0"><a class="btn p" href="/services/">All services</a><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">Book a call</a></div>
 </div></section>
 
 <section class="band" id="journey"><div class="w">
@@ -496,7 +518,7 @@ def home():
  <div class="route"><ol>
   <li><div class="yr">2017</div><h3>Air Force General Hospital</h3><p>Systems Branch Officer, Cairo</p></li>
   <li><div class="yr">2022</div><h3>EDGE-Pro · NSDI</h3><p>PM &amp; Scrum Master for Egypt's National Spatial Data Infrastructure</p></li>
-  <li><div class="yr">2024</div><h3>AI diploma · Projects Manager</h3><p>Four national projects across Egypt and KSA</p></li>
+  <li><div class="yr">2024</div><h3>AI diploma · Project Manager</h3><p>Four national projects across Egypt and KSA</p></li>
   <li><div class="yr">2025</div><h3>Alqotr · Riyadh</h3><p>Project Manager, national GIS and digitisation</p></li>
   <li class="now"><div class="yr">Now</div><h3>Jeddah · AI lead</h3><p>Agentic ERP, AI archiving, Zilal Makkah 3D. Master's in GeoAI.</p></li>
  </ol></div>
@@ -546,18 +568,18 @@ def arabic():
    <div class="kick"><b></b>أعمل حاليًا على نظام ERP بوكلاء ذكاء اصطناعي · متاح لمشاريع AI</div>
    <h1>أبني ذكاءً اصطناعيًا <mark>يُشغّل مؤسسات حقيقية.</mark></h1>
    <p class="lead"><strong>أحمد شحته</strong> مهندس ذكاء اصطناعي وقائد مشاريع تقنية معتمد PMP، يبني وكلاء الذكاء الاصطناعي وأنظمة الأرشفة الذكية وحلول GeoAI للمجموعات القابضة والشركات والمشاريع الحكومية الكبرى. من مجلس الإدارة إلى آخر موظف.</p>
-   <div class="cta"><a class="btn p" href="{CALENDLY}" rel="noopener">احجز مكالمة (30 دقيقة)</a><a class="btn" href="#work">شاهد الأعمال</a><a class="btn" href="#contact">تواصل معي</a></div>
+   <div class="cta"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">احجز مكالمة (30 دقيقة)</a><a class="btn" href="#work">شاهد الأعمال</a><a class="btn" href="#contact">تواصل معي</a></div>
    {stats(True)}
+   <ul class="focus" aria-label="مجالات التركيز">{"".join(f"<li>{x}</li>" for x in ["ERP بوكلاء ذكاء اصطناعي", "وكلاء AI", "الذكاء الاصطناعي للمستندات", "نماذج لغوية عربية", "RAG خاص", "وكلاء صوتيون", "GeoAI", "إدارة مشاريع (PMP)"])}</ul>
   </div>
   <div class="card">
    <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
-   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية" width="620" height="826" fetchpriority="high"></picture><span class="pin">جدة، السعودية</span></div>
+   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta-portrait.webp" type="image/webp"><img src="{PHOTO}" alt="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية" width="620" height="826" fetchpriority="high"></picture><span class="pin">جدة، السعودية</span></div>
    <div class="meta"><div class="nm">أحمد شحته</div><div class="ar" lang="en" dir="ltr" style="direction:ltr;text-align:left">Ahmed Shehta</div><div class="rl">مهندس ذكاء اصطناعي · قائد مشاريع تقنية (PMP) · GeoAI</div><div class="bar" aria-hidden="true"></div></div>
   </div>
  </div>
 </section>
 
-<div class="strip" aria-hidden="true"><div>{"".join(f"<span>{x}</span>" for x in ["ERP بوكلاء ذكاء اصطناعي", "وكلاء AI", "الذكاء الاصطناعي للمستندات", "نماذج لغوية عربية", "RAG خاص", "وكلاء صوتيون", "GeoAI", "إدارة مشاريع (PMP)"])}</div></div>
 
 <section class="band" id="work"><div class="w">
  <h2>أبرز الأعمال</h2>
@@ -579,7 +601,7 @@ def arabic():
   <li><div class="yr">2017</div><h3>مستشفى القوات الجوية</h3><p>ضابط فرع النظم، القاهرة</p></li>
   <li><div class="yr">2022</div><h3>EDGE-Pro · البنية المعلوماتية المكانية</h3><p>مدير مشروع وScrum Master للبنية المعلوماتية المكانية الوطنية في مصر</p></li>
   <li><div class="yr">2024</div><h3>دبلومة AI · مدير مشاريع</h3><p>أربعة مشاريع وطنية في مصر والسعودية</p></li>
-  <li><div class="yr">2025</div><h3>القطر · الرياض</h3><p>مدير مشروع للرقمنة ونظم المعلومات الجغرافية</p></li>
+  <li><div class="yr">2025</div><h3>شركة القطر · الرياض</h3><p>مدير مشروع للرقمنة ونظم المعلومات الجغرافية</p></li>
   <li class="now"><div class="yr">الآن</div><h3>جدة · قائد تقني للذكاء الاصطناعي</h3><p>ERP بوكلاء ذكاء اصطناعي، أرشفة ذكية، ظلال مكة 3D. ماجستير في GeoAI.</p></li>
  </ol></div>
 </div></section>
@@ -665,7 +687,7 @@ def case_page(c, i):
  <dl class="facts">{facts}</dl>
  {shot}
  {sections}
- <p style="margin-top:2em"><a class="btn p" href="{CALENDLY}" rel="noopener">Talk about a similar project</a> <a class="btn" href="/projects/{nxt['slug']}/">Next: {e(nxt['title'])}</a></p>
+ <p style="margin-top:2em"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">Talk about a similar project</a> <a class="btn" href="/projects/{nxt['slug']}/">Next: {e(nxt['title'])}</a></p>
  <p class="mut" style="font-size:14px">Last updated {TODAY}</p>
 </div></section>
 ''' + footer()
@@ -682,9 +704,17 @@ def about():
     body = head("/about/", title, desc, graph) + header("/about/") + f'''
 <section class="band phead"><div class="w">
  <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a> / About</nav>
+ <div class="abgrid"><div>
  <h1>About Ahmed Shehta</h1>
- <p class="lead">Ahmed Shehta (أحمد شحته) is an AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He has built 18+ AI and GIS projects across documents, language, speech, vision and maps, and has spent 10+ years delivering national-scale projects in Egypt and Saudi Arabia. Today he is building an agentic ERP that brings AI agents to every level of a holding group.</p>
+ <p class="lead">Ahmed Shehta (أحمد شحته) is an AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He has built {len(CASES) + len(OTHER)}+ AI and GIS projects across documents, language, speech, vision and maps, and has spent 10+ years delivering national-scale projects in Egypt and Saudi Arabia. Today he is building an agentic ERP that brings AI agents to every level of a holding group.</p>
  <div class="cta"><a class="btn p" href="{CV}">Download CV (PDF)</a><a class="btn" href="/#contact">Contact</a></div>
+ </div>
+ <div class="talk" aria-label="Ahmed's logo introducing him">
+  <div class="bubble" aria-live="off"><span id="say">Hi, I'm Ahmed's logo. Let me tell you about him.</span><i class="caret"></i></div>
+  <div class="l3d" id="l3d">{''.join(f'<img src="/assets/img/logo-mark.webp" alt="" width="221" height="240" style="--z:{k}">' for k in range(8))}<span class="shadow"></span></div>
+  <script type="application/json" id="lines">{json.dumps(["Hi, I'm Ahmed's logo. Let me tell you about him.", "He has built " + str(len(CASES) + len(OTHER)) + "+ AI and GIS projects.", "Right now he's building an agentic ERP: AI agents for every employee of a holding group.", "He digitised archives with Arabic OCR and private LLMs.", "He led Egypt's National Spatial Data Infrastructure portal.", "PMP certified. He ships on time.", "Want to work with him? Book a 30-minute call."])}</script>
+ </div>
+ </div>
 </div></section>
 <section class="band"><div class="w"><h2>Experience</h2><div class="xp">{xp}</div></div></section>
 <section class="band" style="padding-top:0"><div class="w"><h2>Education</h2><div class="xp">{edu}</div></div></section>
@@ -713,7 +743,7 @@ def press_page():
  <p><strong>Ahmed Shehta</strong> in English (not "Shehata") and <strong lang="ar">أحمد شحته</strong> in Arabic. Earlier coverage also used <span lang="ar">أحمد شحتة</span>.</p>
  <h2>Photos</h2>
  <div class="dl">
-  <figure><img src="/assets/img/ahmed-shehta.webp" alt="Ahmed Shehta official portrait" loading="lazy"><figcaption>Official portrait <a href="{PHOTO}">Download</a></figcaption></figure>
+  <figure><img src="/assets/img/ahmed-shehta-portrait.webp" alt="Ahmed Shehta official portrait" loading="lazy"><figcaption>Official portrait <a href="{PHOTO}">Download</a></figcaption></figure>
   <figure><img src="/assets/img/press-nsdi-students-briefing.webp" alt="Ahmed Shehta briefing students at the NSDI centre" loading="lazy" style="object-position:center"><figcaption>NSDI centre, 2023 (press photo)</figcaption></figure>
  </div>
  <h2>Short bio</h2>
@@ -733,6 +763,102 @@ def press_page():
     write("/press/", body)
 
 
+# ---------------------------------------------------------------- GhostShield
+GS_ZIP = "/ghostshield/GhostShield_v2.3_AhmedShehta.zip"
+GS_APPS = ["WhatsApp Web", "Telegram Web", "Facebook & Messenger", "Instagram Direct", "LinkedIn Messaging", "X (Twitter) DMs", "Discord Web", "Slack Web", "Windows desktop apps"]
+GS = {
+ "en": dict(
+  path="/ghostshield/", title="GhostShield – hide WhatsApp and chats while screen sharing (free, Windows + Chrome)",
+  desc="GhostShield is a free 230 KB tool by Ahmed Shehta. Your chats stay sharp on your screen and show as solid black to everyone in Zoom, Google Meet and Teams screen shares. Windows 10/11, Chrome and Edge.",
+  crumb="Home", kick="Free privacy tool · Windows + Chrome/Edge",
+  h1="Share your whole screen. Not your WhatsApp.",
+  lead="GhostShield keeps WhatsApp, Slack and every chat sharp on your screen, and solid black for everyone watching your Zoom, Meet or Teams share. No blur, no manual windows, nothing to remember.",
+  dl="Download free (v2.3)", watch="Watch the 30-second demo", meta="230 KB · Windows 10/11 · Chrome & Edge · no account",
+  stats=[("230 KB", "total download"), ("10 sec", "to set up"), ("9+", "chat apps covered"), ("$0", "free for personal and work use")],
+  demo_h="See it in one shot", demo_p="A real screen recording. Your monitor shows the chat. The meeting shows black.",
+  cmp_h="Why not just a blur extension?",
+  bad_t="Blur extensions", bad=["Blur your own view too, so you can't read your messages.", "Un-blur the moment your mouse hovers over a chat, live on the stream.", "Only change the page's CSS. They have no control over what the screen capture sends."],
+  good_t="GhostShield", good=["Your chats stay 100% sharp for you. No eye strain.", "Uses Windows' own capture exclusion (SetWindowDisplayAffinity, WDA_EXCLUDEFROMCAPTURE), so Zoom, Meet and Teams capture solid black.", "Switches automatically: open a chat tab and it's shielded, go back to work and sharing continues."],
+  apps_h="Works with", apps_more="+ any website you add",
+  steps_h="Running in 10 seconds", steps=[("Download", "Get the 230 KB ZIP and extract it anywhere."), ("Run the installer", "Double-click Install_GhostShield.bat. It registers the small Windows companion and opens Chrome's extensions page."), ("Load the extension", "Click “Load unpacked” and pick the Extension folder. Done.")],
+  faq_h="Questions", faq=[("Is GhostShield free?", "Yes. GhostShield is free for personal and professional use. There is no account, subscription or tracking."), ("Does it work with Zoom, Google Meet and Microsoft Teams?", "Yes. It uses a Windows display setting that screen-capture apps respect, so Zoom, Google Meet, Microsoft Teams and other recorders capture the shielded window as solid black."), ("Can I still read my chats while sharing?", "Yes. That is the point: your screen stays perfectly sharp. Only the people watching the share see black."), ("Which systems does it support?", "Windows 10 and Windows 11, with Google Chrome or Microsoft Edge. It does not run on macOS or Linux."), ("Who made GhostShield?", "Ahmed Shehta, an AI Engineer and Technical Project Lead in Jeddah, Saudi Arabia.")],
+  share_h="Know someone who shares their screen all day?", share_p="Send them GhostShield. It saves one awkward meeting at a time.", copy="Copy link", copied="Link copied",
+  by="Built by", by_t="Ahmed Shehta, AI Engineer & Technical Project Lead (PMP). Need a custom tool like this for your team?", by_cta="Talk to me", other="/ar/ghostshield/", other_l="عربي"),
+ "ar": dict(
+  path="/ar/ghostshield/", title="GhostShield – إخفاء واتساب والمحادثات أثناء مشاركة الشاشة (مجاني)",
+  desc="GhostShield أداة مجانية حجمها 230 كيلوبايت من أحمد شحته: تبقى محادثاتك واضحة أمامك، وتظهر سوداء بالكامل لكل من يشاهد مشاركة الشاشة في Zoom وGoogle Meet وTeams. لنظام Windows 10/11 ومتصفحي Chrome وEdge.",
+  crumb="الرئيسية", kick="أداة خصوصية مجانية · Windows مع Chrome أو Edge",
+  h1="شارك شاشتك كاملة، من دون واتساب.",
+  lead="يُبقي GhostShield واتساب وSlack وكل محادثاتك واضحة أمامك، وسوداء تمامًا لكل من يشاهد مشاركة شاشتك في Zoom أو Meet أو Teams. لا تشويش، ولا نوافذ تُدار يدويًا، ولا شيء عليك تذكّره.",
+  dl="تحميل مجاني (الإصدار 2.3)", watch="شاهد العرض (30 ثانية)", meta="230 كيلوبايت · Windows 10/11 · Chrome وEdge · بلا حساب",
+  stats=[("230 KB", "حجم التحميل"), ("10 ثوانٍ", "للتثبيت"), ("+9", "تطبيقات محادثة"), ("مجانًا", "للاستخدام الشخصي والمهني")],
+  demo_h="الفرق في لقطة واحدة", demo_p="تسجيل حقيقي للشاشة: شاشتك تعرض المحادثة، والاجتماع يرى اللون الأسود.",
+  cmp_h="لماذا لا تكفي إضافات التشويش (Blur)؟",
+  bad_t="إضافات التشويش", bad=["تشوّش الرؤية عليك أنت أيضًا، فلا تستطيع قراءة رسائلك.", "يزول التشويش بمجرد مرور المؤشر على المحادثة، أمام الجميع.", "تعدّل تنسيق الصفحة فقط، ولا تتحكم فيما يُرسَل فعلًا في مشاركة الشاشة."],
+  good_t="GhostShield", good=["محادثاتك واضحة تمامًا أمامك، دون إجهاد للعين.", "يستخدم خاصية الاستبعاد من الالتقاط في Windows ‏(SetWindowDisplayAffinity)، فيلتقط Zoom وMeet وTeams لونًا أسود.", "يعمل تلقائيًا: افتح تبويب المحادثة فيُحجب، وارجع إلى عملك فتستمر المشاركة."],
+  apps_h="يعمل مع", apps_more="+ أي موقع تضيفه",
+  steps_h="جاهز خلال 10 ثوانٍ", steps=[("حمّل الأداة", "نزّل ملف ZIP بحجم 230 كيلوبايت وفك ضغطه في أي مكان."), ("شغّل المثبّت", "انقر مرتين على Install_GhostShield.bat، فيُسجّل المكوّن الصغير في Windows ويفتح صفحة الإضافات في Chrome."), ("حمّل الإضافة", "اختر «Load unpacked» ثم مجلد Extension. انتهى.")],
+  faq_h="أسئلة شائعة", faq=[("هل GhostShield مجاني؟", "نعم، مجاني للاستخدام الشخصي والمهني، بلا حساب ولا اشتراك ولا تتبّع."), ("هل يعمل مع Zoom وGoogle Meet وMicrosoft Teams؟", "نعم. يعتمد على إعداد عرض في Windows تحترمه تطبيقات التقاط الشاشة، فيظهر الجزء المحجوب أسود في Zoom وMeet وTeams وبرامج التسجيل."), ("هل أستطيع قراءة محادثاتي أثناء المشاركة؟", "نعم، وهذه فكرته: شاشتك تبقى واضحة تمامًا، ومن يشاهد المشاركة فقط يرى الأسود."), ("ما الأنظمة المدعومة؟", "Windows 10 وWindows 11 مع Google Chrome أو Microsoft Edge. لا يعمل على macOS أو Linux."), ("من صمّم GhostShield؟", "أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية في جدة بالمملكة العربية السعودية.")],
+  share_h="تعرف شخصًا يشارك شاشته طوال اليوم؟", share_p="أرسل له GhostShield، ووفّر عليه موقفًا محرجًا في الاجتماع القادم.", copy="نسخ الرابط", copied="تم نسخ الرابط",
+  by="من تطوير", by_t="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية (PMP). هل تحتاج أداة مخصصة كهذه لفريقك؟", by_cta="تواصل معي", other="/ghostshield/", other_l="English"),
+}
+
+
+def ghostshield(lang):
+    from urllib.parse import quote
+    g = GS[lang]
+    ar = lang == "ar"
+    home_u = "/ar/" if ar else "/"
+    url = SITE + g["path"]
+    app = {"@type": "SoftwareApplication", "@id": SITE + "/ghostshield/#app", "name": "GhostShield", "softwareVersion": "2.3", "applicationCategory": "SecurityApplication", "operatingSystem": "Windows 10, Windows 11", "browserRequirements": "Google Chrome or Microsoft Edge", "description": g["desc"], "url": url, "downloadUrl": SITE + GS_ZIP, "fileSize": "230KB", "image": SITE + "/assets/img/gs-compare.webp", "screenshot": SITE + "/assets/img/gs-compare.webp", "inLanguage": lang, "isAccessibleForFree": True, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "author": {"@id": PERSON_ID}}
+    faqld = {"@type": "FAQPage", "@id": url + "#faq", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in g["faq"]]}
+    vid = {"@type": "VideoObject", "name": "GhostShield demo", "description": g["demo_p"], "thumbnailUrl": SITE + "/assets/img/gs-poster.webp", "contentUrl": SITE + "/ghostshield/ghostshield_video.mp4", "uploadDate": "2026-12-01", "duration": "PT30S"}
+    graph = [PERSON, WEBSITE, app, faqld, vid, crumbs_ld([(g["crumb"], home_u), ("GhostShield", g["path"])])]
+    alt = [("en", "/ghostshield/"), ("ar", "/ar/ghostshield/")]
+    stats_h = "".join(f"<div><b>{e(a)}</b>{e(b)}</div>" for a, b in g["stats"])
+    li = lambda xs: "".join(f"<li>{e(x)}</li>" for x in xs)
+    apps = "".join(f"<span>{e(a)}</span>" for a in GS_APPS) + f'<span class="more">{e(g["apps_more"])}</span>'
+    steps = "".join(f'<li><b>{i + 1}</b><h3>{e(t)}</h3><p>{e(d)}</p></li>' for i, (t, d) in enumerate(g["steps"]))
+    faq = "".join(f"<details><summary>{e(q)}</summary><p>{e(a)}</p></details>" for q, a in g["faq"])
+    su = quote(url, safe="")
+    st = quote(g["h1"] + " " + url, safe="")
+    share = (f'<a class="btn" href="https://wa.me/?text={st}" target="_blank" rel="noopener">{icon("whatsapp", 18)}WhatsApp</a>'
+             f'<a class="btn" href="https://www.linkedin.com/sharing/share-offsite/?url={su}" target="_blank" rel="noopener">{icon("linkedin", 18)}LinkedIn</a>'
+             f'<a class="btn" href="https://www.facebook.com/sharer/sharer.php?u={su}" target="_blank" rel="noopener">{icon("facebook", 18)}Facebook</a>'
+             f'<button class="btn" type="button" data-share="{url}" data-done="{e(g["copied"])}">{e(g["copy"])}</button>')
+    dl = f'<a class="btn p" href="{GS_ZIP}" download data-dl>{e(g["dl"])}</a>'
+    body = head(g["path"], g["title"], g["desc"], graph, lang=lang, alt=alt, image="/assets/img/gs-compare.webp") + header(g["path"], lang) + f'''
+<section class="band gshero"><div class="w gsgrid">
+ <div>
+  <nav class="crumbs" aria-label="Breadcrumb"><a href="{home_u}">{e(g["crumb"])}</a> / GhostShield · <a href="{g["other"]}" hreflang="{"en" if ar else "ar"}">{g["other_l"]}</a></nav>
+  <p class="kick">{e(g["kick"])}</p>
+  <h1>{e(g["h1"])}</h1>
+  <p class="lead">{e(g["lead"])}</p>
+  <div class="cta">{dl}<a class="btn" href="#demo">{e(g["watch"])}</a></div>
+  <p class="mut gsmeta">{e(g["meta"])}</p>
+ </div>
+ <figure class="gsshot"><img src="/assets/img/gs-compare.webp" width="1280" height="720" alt="{e(g["demo_p"])}" fetchpriority="high"></figure>
+</div>
+<div class="w"><div class="stats gsstats">{stats_h}</div></div></section>
+<section class="band" id="demo" style="background:var(--paper)"><div class="w">
+ <h2>{e(g["demo_h"])}</h2><p class="lead">{e(g["demo_p"])}</p>
+ <video class="gsvid" controls preload="none" playsinline poster="/assets/img/gs-poster.webp" width="1280" height="720"><source src="/ghostshield/ghostshield_video.mp4" type="video/mp4"></video>
+</div></section>
+<section class="band"><div class="w">
+ <h2>{e(g["cmp_h"])}</h2>
+ <div class="gscmp"><div class="bad"><h3>{e(g["bad_t"])}</h3><ul>{li(g["bad"])}</ul></div><div class="good"><h3>{e(g["good_t"])}</h3><ul>{li(g["good"])}</ul></div></div>
+</div></section>
+<section class="band" style="padding-top:0"><div class="w"><h2>{e(g["apps_h"])}</h2><div class="gsapps">{apps}</div></div></section>
+<section class="band" style="background:var(--paper)"><div class="w"><h2>{e(g["steps_h"])}</h2><ol class="gssteps">{steps}</ol><div class="cta" style="margin-top:26px">{dl}</div></div></section>
+<section class="band faq" id="faq"><div class="w" style="max-width:900px"><h2>{e(g["faq_h"])}</h2>{faq}</div></section>
+<section class="band gsshare" style="background:var(--paper)"><div class="w">
+ <h2>{e(g["share_h"])}</h2><p class="lead">{e(g["share_p"])}</p><div class="cta">{share}</div>
+ <div class="gsby"><img src="/assets/img/ahmed-shehta-portrait.webp" alt="" width="56" height="56" loading="lazy"><p><span class="mut">{e(g["by"])}</span><br>{e(g["by_t"])} <a href="{home_u}#contact">{e(g["by_cta"])}</a></p></div>
+</div></section>
+''' + footer(lang)
+    write(g["path"], body)
+
+
 def notfound():
     body = head("/404.html", "Page not found – Ahmed Shehta", "This page does not exist.", [WEBSITE]).replace('content="index, follow, max-image-preview:large"', 'content="noindex"') + header("") + '''
 <section class="band phead"><div class="w"><h1>This page isn't on the map.</h1><p class="lead">The link may be old. Try the <a href="/">home page</a>, <a href="/projects/">projects</a> or <a href="/services/">services</a>.</p></div></section>
@@ -741,8 +867,8 @@ def notfound():
 
 
 def sitemap():
-    pages = ["/", "/ar/", "/services/", "/projects/"] + [f"/projects/{c['slug']}/" for c in CASES] + ["/about/", "/press/", "/ghostshield/"]
-    imgs = {"/": [PHOTO, "/assets/img/press-nsdi-students-briefing.jpg"], "/press/": [PHOTO]}
+    pages = ["/", "/ar/", "/services/", "/projects/"] + [f"/projects/{c['slug']}/" for c in CASES] + ["/about/", "/press/", "/ghostshield/", "/ar/ghostshield/"]
+    imgs = {"/": [PHOTO, "/assets/img/press-nsdi-students-briefing.jpg"], "/press/": [PHOTO], "/ghostshield/": ["/assets/img/gs-compare.webp"]}
     for c in CASES:
         if c["shot"]:
             imgs[f"/projects/{c['slug']}/"] = [f"/assets/img/projects/{c['shot'][0]}.webp"]
@@ -760,7 +886,7 @@ def sitemap():
 
 
 if __name__ == "__main__":
-    home(); arabic(); services(); projects_index(); about(); press_page(); notfound(); sitemap()
+    home(); arabic(); services(); projects_index(); about(); press_page(); ghostshield("en"); ghostshield("ar"); notfound(); sitemap()
     for i, c in enumerate(CASES):
         case_page(c, i)
     print("built")

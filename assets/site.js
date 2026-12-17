@@ -133,6 +133,32 @@ const ro=new ResizeObserver(draw);ro.observe(svg);if(badge)badge.querySelector('
  function upd(){if(!clip)return;const y=still?h:Math.max(0,Math.min(h,scrollY+innerHeight*.62-top));clip.setAttribute('height',y);tip.setAttribute('cy',y);tip.style.opacity=y<=0||y>=h?0:1}
  addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
  new ResizeObserver(()=>requestAnimationFrame(build)).observe(document.body);addEventListener('load',build);build()})();
+// Live chat (Tawk.to): loaded after the first interaction or 6 s, so it never slows the first paint
+window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
+Tawk_API.customStyle={zIndex:8,visibility:{desktop:{position:AR?'bl':'br',xOffset:18,yOffset:18},mobile:{position:AR?'bl':'br',xOffset:10,yOffset:10}}};
+let tk=null;function tawk(){if(tk)return tk;tk=new Promise(res=>{Tawk_API.onLoad=()=>res(Tawk_API);const sc=document.createElement('script');sc.async=true;sc.src='https://embed.tawk.to/6930acaf7d0bf3197dda1595/1jbj253ah';sc.charset='UTF-8';sc.setAttribute('crossorigin','*');document.head.appendChild(sc)});return tk}
+['pointerdown','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,()=>tawk(),{once:true,passive:true}));setTimeout(tawk,6000);
+$$('[data-chat]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-busy','true');tawk().then(t=>{b.removeAttribute('aria-busy');t.maximize&&t.maximize()})}));
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
 $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();
+
+// About: the 3D logo "talks" about Ahmed and tilts toward the pointer
+(function(){
+  var box=document.getElementById('l3d'),say=document.getElementById('say'),src=document.getElementById('lines');
+  if(!box||!say||!src)return;
+  var lines=JSON.parse(src.textContent),reduce=matchMedia('(prefers-reduced-motion: reduce)').matches,i=0;
+  if(reduce){say.textContent=lines.slice(1,4).join(' ');return}
+  function type(t,k){box.classList.add('talking');say.textContent=t.slice(0,k);
+    if(k<t.length)setTimeout(function(){type(t,k+1)},28);
+    else{box.classList.remove('talking');setTimeout(next,2600)}}
+  function next(){i=(i+1)%lines.length;type(lines[i],0)}
+  var io=new IntersectionObserver(function(es){if(es[0].isIntersecting){io.disconnect();type(lines[0],0)}});io.observe(box);
+  addEventListener('pointermove',function(ev){var r=box.getBoundingClientRect(),x=(ev.clientX-r.left-r.width/2)/innerWidth,y=(ev.clientY-r.top-r.height/2)/innerHeight;
+    box.style.transform='rotateY('+(x*40).toFixed(1)+'deg) rotateX('+(-y*30).toFixed(1)+'deg)'},{passive:true});
+})();
+
+// GhostShield: copy share link, count downloads
+document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){
+  var t=b.textContent;(navigator.clipboard?navigator.clipboard.writeText(b.dataset.share):Promise.reject()).then(function(){b.textContent=b.dataset.done;setTimeout(function(){b.textContent=t},2000)}).catch(function(){prompt('',b.dataset.share)})})});
+document.querySelectorAll('[data-dl]').forEach(function(a){a.addEventListener('click',function(){if(window.gtag)gtag('event','file_download',{file_name:'GhostShield_v2.3',link_url:a.href})})});

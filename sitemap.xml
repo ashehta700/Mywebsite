@@ -81,5 +81,12 @@
   <url>
     <loc>https://ahmedshehta.online/ghostshield/</loc>
     <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://ahmedshehta.online/assets/img/gs-compare.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/ar/ghostshield/</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

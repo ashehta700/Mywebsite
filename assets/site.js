@@ -74,24 +74,41 @@ if(log&&qf){
  qf.addEventListener('submit',e=>{e.preventDefault();const i=$('#qin'),v=i.value.trim();if(v){add(v);i.value=''}});
  if(lead)lead.addEventListener('submit',e=>{e.preventDefault();const i=lead.querySelector('input'),v=i.value.trim();if(!okEmail(v)){i.focus();return}const btn=lead.querySelector('button');btn.disabled=true;ej().then(m=>m.send(EJ.svc,EJ.admin,{name:'Ask my AI visitor',email:v,phone:'',subject:'Lead from Ask my AI',message:'A visitor asked to be contacted from the Ask my AI chat.\n\nRecent chat:\n'+[...log.querySelectorAll('.msg.q')].map(x=>'- '+x.textContent).join('\n')})).then(()=>{lead.innerHTML='<span class="ok">Thanks. Ahmed will email you soon.</span>'}).catch(()=>{btn.disabled=false})});
 }
-// Circuit-line hero: thin traces and nodes, drawn in the same line language as the logo
+// Circuit-line hero: traces grow out of the logo badge on the ID card and fan out across the hero
 const svg=document.getElementById('topo');if(svg){
-function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
- let seed=7;const r=()=>(seed=(seed*16807)%2147483647)/2147483647;
- const rtl=document.dir==='rtl',X=x=>rtl?W-x:x,wide=W>=860;
- if(!wide){svg.innerHTML='';return}
- const minX=W*.5,n=16,top=H*.06,step=H*.88/n;let out='';
- for(let i=0;i<n;i++){
-  let x=W+2,y=top+i*step+r()*step*.4;const pts=[[x,y]];
-  const l1=40+r()*(W-minX)*.45;x-=l1;pts.push([x,y]);
-  const d=(r()<.5?-1:1)*(14+r()*30);x-=Math.abs(d);y+=d;pts.push([x,y]);
-  const l2=30+r()*(W-minX)*.35;x=Math.max(minX+r()*30,x-l2);pts.push([x,y]);
-  out+=`<path d="M${pts.map(p=>X(p[0]).toFixed(1)+','+p[1].toFixed(1)).join('L')}" fill="none" stroke="var(--trace)" stroke-width="1.3"/>`;
-  const hot=i%5==2;out+=`<circle cx="${X(x).toFixed(1)}" cy="${y.toFixed(1)}" r="${hot?4.5:3.4}" fill="${hot?'var(--y)':'var(--bg)'}" stroke="${hot?'var(--ink)':'#b8bcb4'}" stroke-width="1.3"/>`;
-  if(r()<.35){const mx=pts[1][0];out+=`<circle cx="${X(mx).toFixed(1)}" cy="${pts[1][1].toFixed(1)}" r="2.2" fill="#b8bcb4"/>`}
- }
- svg.innerHTML=out}
-const ro=new ResizeObserver(draw);ro.observe(svg);}
+const hero=svg.parentElement,badge=hero.querySelector('.hlogo');
+const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let drawn=0;
+function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W||!badge)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const rtl=document.dir==='rtl',hr=hero.getBoundingClientRect(),br=badge.getBoundingClientRect();
+ let cx=br.left+br.width/2-hr.left;const cy=br.top+br.height/2-hr.top,R=br.width/2+4;if(rtl)cx=W-cx;
+ const X=x=>(rtl?W-x:x).toFixed(1),Y=y=>y.toFixed(1),wide=W>=860;
+ let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+ const lanes=[];
+ // left fan: the logo's own circuits leave from the back of the head, so most traces run this way
+ const top=wide?H*.05:Math.max(cy-R-30,0),bot=H*.96,nl=wide?18:5;
+ for(let i=0;i<nl;i++)lanes.push({side:-1,y:top+(bot-top)*(i+.5)/nl});
+ const nr=wide?10:7;for(let i=0;i<nr;i++)lanes.push({side:1,y:(wide?H*.04:cy-R)+((wide?H*.92:H-cy+R)*(i+.5)/nr)});
+ let out='',k=0;const paths=[],S=wide?9:8,J=16;
+ // group lanes by side and direction; nearer lanes turn further out so no two traces cross
+ for(const side of[-1,1])for(const dir of[-1,1]){
+  const g=lanes.filter(L=>L.side===side&&Math.sign(L.y-cy||1)===dir).sort((a,b)=>Math.abs(a.y-cy)-Math.abs(b.y-cy));
+  g.forEach((L,m)=>{
+   const t=(m+1)/(g.length+1),ang=dir*t*Math.PI*.42;
+   const x0=cx+side*Math.cos(ang)*R,y0=cy+Math.sin(ang)*R;
+   const xv=cx+side*(R+14+(g.length-1-m)*S);
+   const yv=Math.abs(L.y-y0)>J?L.y-dir*J:y0;const xd=xv+side*(yv===y0?0:J);
+   const reach=side<0?(wide?W*(.02+rnd()*.34):W*rnd()*.12):W*(.86+rnd()*.14);
+   const xe=side<0?Math.min(reach,xd-30):Math.max(reach,xd+30);
+   const d=`M${X(x0)},${Y(y0)}L${X(xv)},${Y(y0)}L${X(xv)},${Y(yv)}L${X(xd)},${Y(L.y)}L${X(xe)},${Y(L.y)}`;
+   const hot=k%6==3;paths.push(d);
+   out+=`<path class="tr" d="${d}" pathLength="1" style="--d:${(k*.04).toFixed(2)}s"/>`;
+   out+=`<circle class="nd" cx="${X(xe)}" cy="${Y(L.y)}" r="${hot?4.4:3.2}" fill="${hot?'var(--y)':'var(--bg)'}" stroke="${hot?'var(--ink)':'#aeb2aa'}" style="--d:${(k*.04+.9).toFixed(2)}s"/>`;
+   if(rnd()<.3)out+=`<circle class="nd" cx="${X(xd+side*(20+rnd()*60))}" cy="${Y(L.y)}" r="2" fill="#aeb2aa" stroke="none" style="--d:${(k*.04+.7).toFixed(2)}s"/>`;
+   k++})}
+ // a few pulses travel out of the logo along the traces
+ if(!still)[2,7,12,20,24].forEach((i,n)=>{if(paths[i])out+=`<circle r="2.6" fill="var(--y)" stroke="var(--ink)" stroke-width="1"><animateMotion dur="${3.2+n*.7}s" begin="${1.6+n*.9}s" repeatCount="indefinite" path="${paths[i]}"/></circle>`});
+ svg.innerHTML=out;if(!drawn&&!still){svg.classList.add('anim');drawn=1}}
+const ro=new ResizeObserver(draw);ro.observe(svg);if(badge)badge.querySelector('img').addEventListener('load',draw);}
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
 $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();

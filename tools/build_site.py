@@ -443,6 +443,7 @@ def home():
    {stats()}
   </div>
   <div class="card">
+   <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
    <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="Ahmed Shehta, AI Engineer and Technical Project Lead" width="800" height="800" fetchpriority="high"></picture><span class="pin">Jeddah, Saudi Arabia</span></div>
    <div class="meta">
     <div class="nm">Ahmed Shehta</div><div class="ar" lang="ar">أحمد شحته</div>
@@ -549,6 +550,7 @@ def arabic():
    {stats(True)}
   </div>
   <div class="card">
+   <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
    <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية" width="800" height="800" fetchpriority="high"></picture><span class="pin">جدة، السعودية</span></div>
    <div class="meta"><div class="nm">أحمد شحته</div><div class="ar" lang="en" dir="ltr" style="direction:ltr;text-align:left">Ahmed Shehta</div><div class="rl">مهندس ذكاء اصطناعي · قائد مشاريع تقنية (PMP) · GeoAI</div><div class="bar" aria-hidden="true"></div></div>
   </div>

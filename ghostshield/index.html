@@ -587,10 +587,10 @@
         <!-- Media Display Container -->
         <div class="media-container" id="media-viewport">
           <!-- GIF Mode (Default) -->
-          <img id="demo-gif" src="ghostshield_demo.gif" alt="GhostShield Live Comparison GIF" class="img-fluid">
+          <video id="demo-gif" class="img-fluid" autoplay muted loop playsinline preload="auto" poster="real_comparison.jpg" aria-label="GhostShield live comparison"><source src="ghostshield_demo.mp4" type="video/mp4"></video>
 
           <!-- Video Mode (Hidden initially) -->
-          <video id="demo-video" controls loop style="display:none;" poster="real_comparison.jpg">
+          <video id="demo-video" controls loop preload="none" style="display:none;" poster="real_comparison.jpg">
             <source src="ghostshield_video.mp4" type="video/mp4">
             Your browser does not support playing video.
           </video>

@@ -6,6 +6,7 @@ Note: his name is spelled "Shehta", not "Shehata".
 
 ## AI work
 
+- Agentic ERP for a holding group (in progress): AI agents inside the company's ERP that support everyone from the board of directors to each employee
 - AI Smart Archiving System: OCR + LLMs + pgvector for natural-language search over legacy documents
 - Drive-Thru AI Agent: ASR, TTS and LLM orchestration integrated with POS systems
 - Offline enterprise RAG chatbot (GOIEC): web scraping, Weaviate and local LLMs
@@ -25,7 +26,12 @@ Note: his name is spelled "Shehta", not "Shehata".
 
 ## Links
 
-- [Website](https://ahmedshehta.online/): portfolio, experience, projects and certificates
+- [Website](https://ahmedshehta.online/): home, selected AI work and contact
+- [Services](https://ahmedshehta.online/services/): agentic systems, Document AI, private RAG assistants, voice agents, GeoAI, AI project delivery
+- [Projects](https://ahmedshehta.online/projects/): all projects, with case studies such as [Agentic ERP](https://ahmedshehta.online/projects/agentic-erp/) and [Smart Archive System](https://ahmedshehta.online/projects/smart-archive-system/)
+- [About](https://ahmedshehta.online/about/): experience, education, certificates and skills
+- [Press](https://ahmedshehta.online/press/): press coverage, photos and official bios
+- [Arabic version](https://ahmedshehta.online/ar/)
 - [CV (PDF)](https://ahmedshehta.online/images/ahmed-shehta-cv.pdf)
 - [GhostShield](https://ahmedshehta.online/ghostshield/): free screen-share privacy tool for Windows and Chrome, built by Ahmed Shehta
 - [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)

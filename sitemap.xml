@@ -1,15 +1,74 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://ahmedshehta.online/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedshehta.online/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedshehta.online/ar/"/>
+    <image:image>
+      <image:loc>https://ahmedshehta.online/images/ahmed-shehta.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://ahmedshehta.online/assets/img/press-nsdi-students-briefing.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/ar/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://ahmedshehta.online/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://ahmedshehta.online/ar/"/>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/services/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/agentic-erp/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/smart-archive-system/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://ahmedshehta.online/assets/img/projects/smart-archive-system.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/offline-enterprise-rag-chatbot/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/drive-thru-ai-agent/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/ai-building-detection/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/projects/nsdi-geo-portal/</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://ahmedshehta.online/assets/img/projects/nsdi-geo-portal.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/about/</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
+    <loc>https://ahmedshehta.online/press/</loc>
+    <lastmod>2026-12-17</lastmod>
     <image:image>
       <image:loc>https://ahmedshehta.online/images/ahmed-shehta.jpg</image:loc>
     </image:image>
   </url>
   <url>
     <loc>https://ahmedshehta.online/ghostshield/</loc>
-    <lastmod>2026-12-07</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
 </urlset>

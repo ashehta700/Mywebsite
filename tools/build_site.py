@@ -11,6 +11,7 @@ sitemap.xml. Shared styles and scripts live in assets/site.css and assets/site.j
 import html
 import hashlib
 import json
+import re
 import os
 
 SITE = "https://ahmedshehta.online"
@@ -284,8 +285,24 @@ def crumbs_ld(items):
     return {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": i + 1, "name": n, "item": SITE + u} for i, (n, u) in enumerate(items)]}
 
 
+def snippet(text, limit=158):
+    """Search-result length: whole sentences up to the limit, else cut at a word."""
+    if len(text) <= limit:
+        return text
+    out = ""
+    for sent in re.split(r"(?<=[.!?؟])\s+", text):
+        if len(out) + len(sent) + 1 > limit:
+            break
+        out = (out + " " + sent).strip()
+    if len(out) >= 80:
+        return out
+    cut = text[:limit - 1].rsplit(" ", 1)[0].rstrip(",;:·–-")
+    return cut + "…"
+
+
 def head(path, title, desc, graph, lang="en", alt=None, og_type="website", image=OG):
     url = SITE + path
+    desc = snippet(desc)
     alts = ""
     if alt:
         alts = "".join(f'<link rel="alternate" hreflang="{l}" href="{SITE}{u}">' for l, u in alt) + f'<link rel="alternate" hreflang="x-default" href="{SITE}/">'
@@ -473,7 +490,7 @@ def press_block(ar=False):
 
 # ---------------------------------------------------------------- pages
 def home():
-    desc = "Ahmed Shehta (أحمد شحته) is an AI Engineer and PMP-certified Technical Project Lead in Jeddah, Saudi Arabia, building agentic systems, Document AI, private LLM assistants and GeoAI for enterprises and national projects."
+    desc = "Ahmed Shehta (أحمد شحته) is an AI Engineer and PMP-certified Technical Project Lead in Jeddah building AI agents, agentic ERP, Document AI and GeoAI."
     title = "Ahmed Shehta – AI Engineer & Technical Project Lead (PMP)"
     graph = [PERSON, WEBSITE,
              {"@type": "ProfilePage", "@id": SITE + "/#profilepage", "url": SITE + "/", "name": title, "inLanguage": "en", "dateModified": TODAY, "mainEntity": {"@id": PERSON_ID}},
@@ -555,7 +572,7 @@ def home():
 
 
 def arabic():
-    desc = "أحمد شحته مهندس ذكاء اصطناعي وقائد مشاريع تقنية معتمد PMP في جدة، يبني وكلاء الذكاء الاصطناعي وأنظمة ERP الذكية والأرشفة الذكية وحلول GeoAI للمجموعات القابضة والجهات الحكومية في السعودية ومصر."
+    desc = "أحمد شحته مهندس ذكاء اصطناعي وقائد مشاريع تقنية معتمد PMP في جدة، يبني وكلاء الذكاء الاصطناعي وأنظمة ERP الذكية والأرشفة الذكية وحلول GeoAI."
     title = "أحمد شحته – مهندس ذكاء اصطناعي وقائد مشاريع تقنية (PMP)"
     faq_ar = [("من هو أحمد شحته؟", "أحمد شحته مهندس ذكاء اصطناعي وقائد مشاريع تقنية معتمد PMP، مقيم في جدة بالمملكة العربية السعودية. يبني وكلاء الذكاء الاصطناعي وحلول الأرشفة الذكية والمساعدات المؤسسية الخاصة وGeoAI للمجموعات القابضة والشركات والمشاريع الحكومية في السعودية ومصر."),
               ("على ماذا يعمل حاليًا؟", "يبني نظام ERP بوكلاء ذكاء اصطناعي لمجموعة قابضة، يخدم الجميع من مجلس الإدارة إلى كل موظف في شركات المجموعة."),
@@ -640,7 +657,7 @@ def arabic():
 
 
 def services():
-    title = "AI services – Ahmed Shehta"
+    title = "AI services – Ahmed Shehta, AI Engineer (PMP)"
     desc = "AI services by Ahmed Shehta: agentic systems and AI-powered ERP, Document AI and smart archiving, private RAG assistants, voice AI agents, GeoAI and PMP-led AI project delivery."
     graph = [PERSON, WEBSITE, crumbs_ld([("Home", "/"), ("Services", "/services/")]),
              {"@type": "Service", "@id": SITE + "/services/#services", "name": "AI engineering and delivery services", "provider": {"@id": PERSON_ID}, "areaServed": ["Saudi Arabia", "GCC", "Egypt"],
@@ -658,7 +675,7 @@ def services():
 
 
 def projects_index():
-    title = "Projects – Ahmed Shehta"
+    title = "AI & GIS projects – Ahmed Shehta, AI Engineer"
     desc = "AI and GIS projects by Ahmed Shehta: agentic ERP, smart archiving with OCR and LLMs, offline RAG chatbot, drive-thru voice agent, AI building detection and Egypt's NSDI geo portal."
     graph = [PERSON, WEBSITE, crumbs_ld([("Home", "/"), ("Projects", "/projects/")]),
              {"@type": "ItemList", "name": "Projects by Ahmed Shehta", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/projects/{c['slug']}/", "name": c["title"]} for i, c in enumerate(CASES)]}]
@@ -743,7 +760,7 @@ def about():
 
 
 def press_page():
-    title = "Press kit – Ahmed Shehta"
+    title = "Press & media – Ahmed Shehta, AI Engineer"
     desc = "Press kit for Ahmed Shehta (أحمد شحته): official photos, short and long bios in English and Arabic, name spelling, press coverage and contact."
     graph = [PERSON, WEBSITE, crumbs_ld([("Home", "/"), ("Press", "/press/")])]
     short_en = "Ahmed Shehta is an AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He builds agentic systems, Document AI and GeoAI for holding groups, enterprises and national government projects in Saudi Arabia and Egypt."
@@ -786,7 +803,7 @@ GS_ZIP = "/ghostshield/GhostShield_v2.3_AhmedShehta.zip"
 GS_APPS = ["WhatsApp Web", "Telegram Web", "Facebook & Messenger", "Instagram Direct", "LinkedIn Messaging", "X (Twitter) DMs", "Discord Web", "Slack Web", "Windows desktop apps"]
 GS = {
  "en": dict(
-  path="/ghostshield/", title="GhostShield – hide WhatsApp and chats while screen sharing (free, Windows + Chrome)",
+  path="/ghostshield/", title="GhostShield – hide chats while screen sharing (free tool)",
   desc="GhostShield is a free 230 KB tool by Ahmed Shehta. Your chats stay sharp on your screen and show as solid black to everyone in Zoom, Google Meet and Teams screen shares. Windows 10/11, Chrome and Edge.",
   crumb="Home", kick="Free privacy tool · Windows + Chrome/Edge",
   h1="Share your whole screen. Not your WhatsApp.",

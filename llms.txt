@@ -1,6 +1,6 @@
 # Ahmed Shehta
 
-> Ahmed Shehta (Arabic: أحمد شحته) is a Senior AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He has 4+ years of experience building AI across domains: LLMs and RAG, AI agents, speech (ASR/TTS), computer vision (YOLOv8), OCR and GeoAI, and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
+> Ahmed Shehta (Arabic: أحمد شحته) is a Senior AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He builds AI across domains: LLMs and RAG, AI agents, speech (ASR/TTS), computer vision (YOLOv8), OCR and GeoAI, and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
 
 Note: his name is spelled "Shehta", not "Shehata".
 
@@ -33,6 +33,7 @@ Note: his name is spelled "Shehta", not "Shehata".
 - [Projects](https://ahmedshehta.online/projects/): all projects, with case studies such as [Agentic ERP](https://ahmedshehta.online/projects/agentic-erp/) and [Smart Archive System](https://ahmedshehta.online/projects/smart-archive-system/)
 - [About](https://ahmedshehta.online/about/): experience, education, certificates and skills
 - [Press](https://ahmedshehta.online/press/): press coverage, photos and official bios
+- [GhostShield](https://ahmedshehta.online/ghostshield/): his free Windows tool that hides chats during screen sharing
 - [Arabic version](https://ahmedshehta.online/ar/)
 - [Book a 30-minute call](https://calendly.com/ashehta700/30min)
 - [YouTube project demos](https://www.youtube.com/@ahmedshehta4089)

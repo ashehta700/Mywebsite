@@ -56,7 +56,7 @@ PERSON = {
     "knowsAbout": ["Artificial Intelligence", "AI Agents", "Agentic AI", "Enterprise Resource Planning (ERP)", "Large Language Models (LLMs)", "Retrieval-Augmented Generation (RAG)", "Document AI", "OCR", "Speech Recognition (ASR) and Text-to-Speech", "Computer Vision", "YOLOv8", "GeoAI", "Geographic Information Systems (GIS)", "Vector Databases", "Project Management", "Agile and Scrum", "Python", "FastAPI", "Django", "Docker", "Kubernetes", "Digital Transformation"],
     "knowsLanguage": ["Arabic", "English"],
     "url": SITE + "/",
-    "image": {"@type": "ImageObject", "url": SITE + PHOTO, "width": 800, "height": 800, "caption": "Ahmed Shehta (أحمد شحته)"},
+    "image": {"@type": "ImageObject", "url": SITE + PHOTO, "width": 620, "height": 826, "caption": "Ahmed Shehta (أحمد شحته)"},
     "subjectOf": [
         {"@type": "NewsArticle", "url": "https://www.elwatannews.com/news/details/6499316", "publisher": {"@type": "Organization", "name": "El Watan News"}, "datePublished": "2023-03-30", "inLanguage": "ar"},
         {"@type": "NewsArticle", "url": "https://www.dostor.org/4344845", "publisher": {"@type": "Organization", "name": "Al-Dostor"}, "inLanguage": "ar"},
@@ -444,7 +444,7 @@ def home():
   </div>
   <div class="card">
    <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
-   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="Ahmed Shehta, AI Engineer and Technical Project Lead" width="800" height="800" fetchpriority="high"></picture><span class="pin">Jeddah, Saudi Arabia</span></div>
+   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="Ahmed Shehta, AI Engineer and Technical Project Lead" width="620" height="826" fetchpriority="high"></picture><span class="pin">Jeddah, Saudi Arabia</span></div>
    <div class="meta">
     <div class="nm">Ahmed Shehta</div><div class="ar" lang="ar">أحمد شحته</div>
     <div class="rl">AI Engineer · Technical Project Lead (PMP) · GeoAI</div>
@@ -551,7 +551,7 @@ def arabic():
   </div>
   <div class="card">
    <span class="hlogo" aria-hidden="true"><img src="/assets/img/logo-mark.webp" alt="" width="221" height="240"></span>
-   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية" width="800" height="800" fetchpriority="high"></picture><span class="pin">جدة، السعودية</span></div>
+   <div class="ph"><picture><source srcset="/assets/img/ahmed-shehta.webp" type="image/webp"><img src="{PHOTO}" alt="أحمد شحته، مهندس ذكاء اصطناعي وقائد مشاريع تقنية" width="620" height="826" fetchpriority="high"></picture><span class="pin">جدة، السعودية</span></div>
    <div class="meta"><div class="nm">أحمد شحته</div><div class="ar" lang="en" dir="ltr" style="direction:ltr;text-align:left">Ahmed Shehta</div><div class="rl">مهندس ذكاء اصطناعي · قائد مشاريع تقنية (PMP) · GeoAI</div><div class="bar" aria-hidden="true"></div></div>
   </div>
  </div>

@@ -74,6 +74,8 @@ if(log&&qf){
  qf.addEventListener('submit',e=>{e.preventDefault();const i=$('#qin'),v=i.value.trim();if(v){add(v);i.value=''}});
  if(lead)lead.addEventListener('submit',e=>{e.preventDefault();const i=lead.querySelector('input'),v=i.value.trim();if(!okEmail(v)){i.focus();return}const btn=lead.querySelector('button');btn.disabled=true;ej().then(m=>m.send(EJ.svc,EJ.admin,{name:'Ask my AI visitor',email:v,phone:'',subject:'Lead from Ask my AI',message:'A visitor asked to be contacted from the Ask my AI chat.\n\nRecent chat:\n'+[...log.querySelectorAll('.msg.q')].map(x=>'- '+x.textContent).join('\n')})).then(()=>{lead.innerHTML='<span class="ok">Thanks. Ahmed will email you soon.</span>'}).catch(()=>{btn.disabled=false})});
 }
+// x of the page's circuit trunk (LTR coordinates): just outside the content column
+const trunkX=W=>W>=1100?Math.max(24,(W-1180)/2-34):W>=600?12:7;
 // Circuit-line hero: traces grow out of the logo badge on the ID card and fan out across the hero
 const svg=document.getElementById('topo');if(svg){
 const hero=svg.parentElement,badge=hero.querySelector('.hlogo');
@@ -105,10 +107,32 @@ function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W||!badge)return;
    out+=`<circle class="nd" cx="${X(xe)}" cy="${Y(L.y)}" r="${hot?4.4:3.2}" fill="${hot?'var(--y)':'var(--bg)'}" stroke="${hot?'var(--ink)':'#aeb2aa'}" style="--d:${(k*.04+.9).toFixed(2)}s"/>`;
    if(rnd()<.3)out+=`<circle class="nd" cx="${X(xd+side*(20+rnd()*60))}" cy="${Y(L.y)}" r="2" fill="#aeb2aa" stroke="none" style="--d:${(k*.04+.7).toFixed(2)}s"/>`;
    k++})}
+ // one trace leaves the hero at the bottom and becomes the trunk that runs down the page
+ {const tx=trunkX(W),xv=cx-R-14-((wide?11:3))*S-8,y0=cy+Math.sin(Math.PI*.46)*R,x0=cx-Math.cos(Math.PI*.46)*R;
+  const yb=H-26,d=`M${X(x0)},${Y(y0)}L${X(xv)},${Y(y0)}L${X(xv)},${Y(yb-16)}L${X(xv-16)},${Y(yb)}L${X(tx+16)},${Y(yb)}L${X(tx)},${Y(yb+16)}L${X(tx)},${Y(H+2)}`;
+  if(xv-16>tx+16){paths.push(d);out+=`<path class="tr" d="${d}" pathLength="1" style="--d:.2s;stroke:#9da19a"/>`}}
  // a few pulses travel out of the logo along the traces
  if(!still)[2,7,12,20,24].forEach((i,n)=>{if(paths[i])out+=`<circle r="2.6" fill="var(--y)" stroke="var(--ink)" stroke-width="1"><animateMotion dur="${3.2+n*.7}s" begin="${1.6+n*.9}s" repeatCount="indefinite" path="${paths[i]}"/></circle>`});
  svg.innerHTML=out;if(!drawn&&!still){svg.classList.add('anim');drawn=1}}
 const ro=new ResizeObserver(draw);ro.observe(svg);if(badge)badge.querySelector('img').addEventListener('load',draw);}
+// Trunk: the trace keeps going down with the page and branches into every section heading
+(()=>{const ns='http://www.w3.org/2000/svg',foot=document.querySelector('footer');if(!foot)return;
+ const sv=document.createElementNS(ns,'svg');sv.id='trunk';sv.setAttribute('aria-hidden','true');document.body.appendChild(sv);
+ const still=matchMedia('(prefers-reduced-motion: reduce)').matches;let top=0,h=0,clip=null,tip=null;
+ function build(){const W=document.documentElement.clientWidth,rtl=document.dir==='rtl',X=x=>(rtl?W-x:x).toFixed(1);
+  const hero=document.querySelector('.hero'),head=document.querySelector('header');
+  top=hero?hero.offsetTop+hero.offsetHeight:head.offsetHeight;h=foot.offsetTop-top;if(h<50)return;
+  sv.style.top=top+'px';sv.style.height=h+'px';sv.setAttribute('viewBox',`0 0 ${W} ${h}`);
+  const tx=trunkX(W);let d=`M${X(tx)},0L${X(tx)},${h-12}`,j='';
+  document.querySelectorAll('main .band h2:not(.plain)').forEach(t=>{const r=t.getBoundingClientRect(),y=r.top+scrollY-top+4;if(y<10||y>h-10)return;
+   const xh=rtl?W-r.right:r.left;if(xh-tx<20)return;const k=Math.min(18,(xh-tx)/2);
+   d+=`M${X(tx)},${(y-k).toFixed(1)}L${X(tx+k)},${y.toFixed(1)}L${X(xh-2)},${y.toFixed(1)}`;
+   j+=`<circle class="jn" cx="${X(tx)}" cy="${(y-k).toFixed(1)}" r="2.8"/>`});
+  sv.innerHTML=`<defs><clipPath id="tclip"><rect x="0" y="0" width="${W}" height="0"/></clipPath></defs><path class="base" d="${d}"/>${j}<g class="live-g" clip-path="url(#tclip)"><path class="live" d="${d}"/>${j}</g><circle class="tip" cx="${X(tx)}" cy="0" r="4.2"/>`;
+  clip=sv.querySelector('#tclip rect');tip=sv.querySelector('.tip');upd()}
+ function upd(){if(!clip)return;const y=still?h:Math.max(0,Math.min(h,scrollY+innerHeight*.62-top));clip.setAttribute('height',y);tip.setAttribute('cy',y);tip.style.opacity=y<=0||y>=h?0:1}
+ addEventListener('scroll',()=>requestAnimationFrame(upd),{passive:true});
+ new ResizeObserver(()=>requestAnimationFrame(build)).observe(document.body);addEventListener('load',build);build()})();
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
 $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();

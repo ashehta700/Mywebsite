@@ -113,7 +113,10 @@ let tk=null;function tawk(){if(tk)return tk;tk=new Promise(res=>{
  Tawk_API.onUnreadCountChanged=n=>{if(fab)fab.dataset.unread=n>0?n:''};
  const sc=document.createElement('script');sc.async=true;sc.src='https://embed.tawk.to/6930acaf7d0bf3197dda1595/1jbj253ah';sc.charset='UTF-8';sc.setAttribute('crossorigin','*');document.head.appendChild(sc)});return tk}
 ['pointerdown','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,()=>tawk(),{once:true,passive:true}));setTimeout(tawk,6000);
-$$('[data-chat]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-busy','true');tawk().then(t=>{b.removeAttribute('aria-busy');t.showWidget();t.maximize();if(fab)fab.hidden=true})}));
+// If the chat can't load (blocked by an extension or network), fall back to WhatsApp after 6 s
+$$('[data-chat]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-busy','true');let done=false;
+ const fb=setTimeout(()=>{if(!done){b.removeAttribute('aria-busy');window.open('https://wa.me/201286047384','_blank','noopener')}},6000);
+ tawk().then(t=>{done=true;clearTimeout(fb);b.removeAttribute('aria-busy');t.showWidget();t.maximize();if(fab)fab.hidden=true})}));
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
 $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();

@@ -1,14 +1,17 @@
 # Ahmed Shehta
 
-> Ahmed Shehta (Arabic: أحمد شحته) is a Senior AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He has 4+ years of experience building AI across domains: LLMs and RAG, AI agents, speech (ASR/TTS), computer vision (YOLOv8), OCR and GeoAI, and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
+> Ahmed Shehta (Arabic: أحمد شحته) is a Senior AI Engineer and PMP-certified Technical Project Lead based in Jeddah, Saudi Arabia. He builds AI across domains: LLMs and RAG, AI agents, speech (ASR/TTS), computer vision (YOLOv8), OCR and GeoAI, and 10+ years delivering national-scale GIS, remote sensing and digital-transformation projects in Egypt and Saudi Arabia.
 
 Note: his name is spelled "Shehta", not "Shehata".
 
 ## AI work
 
+- Agentic ERP for a holding group (in progress): AI agents inside the company's ERP that support everyone from the board of directors to each employee
 - AI Smart Archiving System: OCR + LLMs + pgvector for natural-language search over legacy documents
+- Zilal Makkah 3D: free 3D navigation app that guides pilgrims around the Grand Mosque along shaded routes, following the sun (CesiumJS, live demo)
+- AI video generation pipeline: news clips to finished Arabic videos with transcription, translation, TTS, editing and upload
 - Drive-Thru AI Agent: ASR, TTS and LLM orchestration integrated with POS systems
-- Offline enterprise RAG chatbot (GOIEC): web scraping, Weaviate and local LLMs
+- Offline enterprise RAG assistant: moved a government chatbot from paid cloud APIs to local models (Qwen 2.5 14B via Ollama, Weaviate, local Whisper), in Arabic, English and French
 - AI Building Detection: YOLOv8 computer vision with GIS integration
 
 ## Profile
@@ -25,7 +28,16 @@ Note: his name is spelled "Shehta", not "Shehata".
 
 ## Links
 
-- [Website](https://ahmedshehta.online/): portfolio, experience, projects and certificates
+- [Website](https://ahmedshehta.online/): home, selected AI work and contact
+- [Services](https://ahmedshehta.online/services/): agentic systems, Document AI, private RAG assistants, voice agents, GeoAI, AI project delivery
+- [Projects](https://ahmedshehta.online/projects/): all projects, with case studies such as [Agentic ERP](https://ahmedshehta.online/projects/agentic-erp/) and [Smart Archive System](https://ahmedshehta.online/projects/smart-archive-system/)
+- [About](https://ahmedshehta.online/about/): experience, education, certificates and skills
+- [Press](https://ahmedshehta.online/press/): press coverage, photos and official bios
+- [GhostShield](https://ahmedshehta.online/ghostshield/): his free Windows tool that hides chats during screen sharing
+- [Arabic version](https://ahmedshehta.online/ar/)
+- [Book a 30-minute call](https://calendly.com/ashehta700/30min)
+- [YouTube project demos](https://www.youtube.com/@ahmedshehta4089)
+- [GitHub](https://github.com/ashehta700): 35+ public repositories
 - [CV (PDF)](https://ahmedshehta.online/images/ahmed-shehta-cv.pdf)
 - [GhostShield](https://ahmedshehta.online/ghostshield/): free screen-share privacy tool for Windows and Chrome, built by Ahmed Shehta
 - [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)

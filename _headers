@@ -1,0 +1,20 @@
+# Long cache for static assets (site.css/site.js are versioned with ?v=)
+/assets/site.css
+  Cache-Control: public, max-age=31536000, immutable
+/assets/site.js
+  Cache-Control: public, max-age=31536000, immutable
+# Images can be replaced under the same name, so browsers re-check them daily
+/assets/img/*
+  Cache-Control: public, max-age=86400
+/images/*
+  Cache-Control: public, max-age=86400
+/ghostshield/*.mp4
+  Cache-Control: public, max-age=2592000
+
+# Security headers for every page
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Strict-Transport-Security: max-age=31536000; includeSubDomains

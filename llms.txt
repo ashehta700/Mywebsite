@@ -8,8 +8,10 @@ Note: his name is spelled "Shehta", not "Shehata".
 
 - Agentic ERP for a holding group (in progress): AI agents inside the company's ERP that support everyone from the board of directors to each employee
 - AI Smart Archiving System: OCR + LLMs + pgvector for natural-language search over legacy documents
+- Zilal Makkah 3D: free 3D navigation app that guides pilgrims around the Grand Mosque along shaded routes, following the sun (CesiumJS, live demo)
+- AI video generation pipeline: news clips to finished Arabic videos with transcription, translation, TTS, editing and upload
 - Drive-Thru AI Agent: ASR, TTS and LLM orchestration integrated with POS systems
-- Offline enterprise RAG chatbot (GOIEC): web scraping, Weaviate and local LLMs
+- Offline enterprise RAG assistant: moved a government chatbot from paid cloud APIs to local models (Qwen 2.5 14B via Ollama, Weaviate, local Whisper), in Arabic, English and French
 - AI Building Detection: YOLOv8 computer vision with GIS integration
 
 ## Profile
@@ -32,6 +34,9 @@ Note: his name is spelled "Shehta", not "Shehata".
 - [About](https://ahmedshehta.online/about/): experience, education, certificates and skills
 - [Press](https://ahmedshehta.online/press/): press coverage, photos and official bios
 - [Arabic version](https://ahmedshehta.online/ar/)
+- [Book a 30-minute call](https://calendly.com/ashehta700/30min)
+- [YouTube project demos](https://www.youtube.com/@ahmedshehta4089)
+- [GitHub](https://github.com/ashehta700): 35+ public repositories
 - [CV (PDF)](https://ahmedshehta.online/images/ahmed-shehta-cv.pdf)
 - [GhostShield](https://ahmedshehta.online/ghostshield/): free screen-share privacy tool for Windows and Chrome, built by Ahmed Shehta
 - [LinkedIn](https://www.linkedin.com/in/ahmed-shehta)

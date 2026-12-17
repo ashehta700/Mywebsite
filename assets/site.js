@@ -93,5 +93,5 @@ function draw(){const W=svg.clientWidth,H=svg.clientHeight;if(!W)return;svg.setA
  svg.innerHTML=out}
 const ro=new ResizeObserver(draw);ro.observe(svg);}
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
-$$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';b.replaceChildren(f)},{once:true}));
+$$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();

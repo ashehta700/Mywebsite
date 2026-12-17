@@ -1,4 +1,4 @@
-/* Ahmed Shehta site script: hero map, project visuals, filters, Ask my AI, contact */
+/* Ahmed Shehta site script: hero map, project visuals, filters, live chat, contact */
 (()=>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const AR=document.documentElement.lang==='ar';
@@ -43,37 +43,6 @@ if(cf){
   .finally(()=>{btn.disabled=false})});
 }
 
-/* Ask my AI: answers from a small knowledge base about Ahmed's work */
-const KB=[
- [["now","current","currently","building","erp","agentic","holding","agents","الحالي","دلوقتي","erp","وكلاء"],"Right now Ahmed is building an agentic ERP for a holding group: AI agents that support everyone from the board of directors to each employee across its companies, handling approvals, reporting and daily work with people in the loop.","/projects/agentic-erp/"],
- [["llm","llms","gpt","rag","chatbot","chat","language","شات","بوت"],"With LLMs he has built a smart archiving system that searches legacy documents in natural language, a fully offline enterprise RAG chatbot with Weaviate and local LLMs, and a drive-thru voice agent that combines speech recognition, text-to-speech and an LLM with POS systems.","/projects/"],
- [["archive","archiving","ocr","document","documents","paper","أرشيف","أرشفة","مستندات"],"The Smart Archive System uses OCR, embeddings and LLMs so staff can search large paper archives in plain language, with full-text and semantic search built on FastAPI.","/projects/smart-archive-system/"],
- [["offline","private","privacy","weaviate","local","sovereign","خصوصية","اوفلاين"],"For organisations that cannot send data outside, he built an offline enterprise RAG assistant: web scraping, a Weaviate vector database and local LLMs, all running on-premise.","/projects/offline-enterprise-rag-chatbot/"],
- [["voice","speech","asr","tts","drive","restaurant","pos","صوت","مطاعم"],"The Drive-Thru AI Agent takes voice orders end to end: speech recognition, text-to-speech and LLM orchestration, integrated with the point-of-sale system.","/projects/drive-thru-ai-agent/"],
- [["geoai","gis","map","maps","satellite","building","buildings","yolo","vision","خرائط","خرايط","اقمار","مباني"],"His GeoAI work includes a YOLOv8 pipeline that detects buildings in aerial and satellite imagery and feeds them into GIS, street-level object detection mapped to real coordinates, and a Master's degree in GeoAI at Zagazig University.","/projects/ai-building-detection/"],
- [["national","government","nsdi","egypt","spatial","infrastructure","حكومي","حكومة","البنية","مصر"],"He was project manager and Scrum Master for Egypt's National Spatial Data Infrastructure (NSDI) portal, and has delivered national e-government and GIS projects across Egypt and Saudi Arabia.","/projects/nsdi-geo-portal/"],
- [["pmp","manage","management","lead","leader","deliver","delivery","project","إدارة","مدير","مشروع"],"Yes. He is a PMP-certified Technical Project Lead who runs cross-functional teams under Agile and Waterfall, from scope and stakeholders to on-premise deployment with Docker and Kubernetes.","/about/"],
- [["services","hire","help","consult","price","cost","offer","خدمات","تعاون","سعر"],"He helps organisations with agentic systems and AI-powered ERP, Document AI, private RAG assistants, voice agents, GeoAI and end-to-end AI project delivery. The fastest way to start is a short call.","/services/"],
- [["contact","email","whatsapp","call","meet","reach","تواصل","ايميل","واتساب","مكالمة"],"You can book a 30-minute call on Calendly, send a message from the form at the bottom of this page, or message him on WhatsApp. Leave your email below and he will get back to you.","#contact"],
- [["experience","years","background","career","cv","resume","خبرة","سيرة"],"Ahmed has delivered 15+ AI and GIS projects, with 35+ repositories on GitHub, and 10+ years on national-scale projects in Egypt and Saudi Arabia, across roles from systems officer and full-stack developer to project manager and technical lead.","/about/"],
- [["certificate","certificates","certified","education","degree","master","شهادات","ماجستير"],"He holds the PMP, an Oracle Cloud Infrastructure Associate certification, a Machine Learning and AI diploma from AMIT, an ITI full-stack diploma and several Esri GIS certificates, and is pursuing a Master's in GeoAI.","/about/#certificates"],
- [["ghostshield","ghost","screen","zoom","teams","meet","privacy tool"],"GhostShield is his free screen-share privacy tool for Windows and Chrome. It hides private chats from viewers on Zoom, Meet and Teams while you still see them.","/ghostshield/"],
- [["zilal","makkah","mecca","hajj","umrah","heat","shade","3d","cesium","مكة","ظلال","حج"],"Zilal Makkah 3D is his free 3D navigation app for pilgrims around the Grand Mosque: it tracks the sun minute by minute and suggests shaded walking routes instead of the shortest exposed path. Built with CesiumJS, with a live demo and video.","/projects/zilal-makkah-3d/"],
- [["video","youtube","news","generation","generate","tts","فيديو","يوتيوب"],"His AI video pipeline turns news clips into finished Arabic videos automatically: scraping, transcription, translation, text-to-speech, video composition, thumbnails and upload, run by FastAPI and a daily scheduler.","/projects/ai-video-generation/"],
- [["where","location","based","jeddah","saudi","جدة","السعودية","فين"],"He is based in Jeddah, Saudi Arabia, and works with teams in Saudi Arabia, the GCC and Egypt.","/about/"]
-];
-const norm=t=>t.toLowerCase().replace(/[^\p{L}\p{N}\s]/gu,' ').split(/\s+/).filter(Boolean);
-function answer(q){const w=norm(q);let best=null,bs=0;for(const k of KB){let sc=0;for(const x of k[0])if(w.some(y=>y===x||(x.length>3&&y.startsWith(x))))sc++;if(sc>bs){bs=sc;best=k}}return best||[[],"I can only answer questions about Ahmed's work, projects and services. Try one of the suggestions, or leave your email and he will reply himself.","#contact"]}
-const log=$('#log'),chips=$('#chips'),qf=$('#f');
-if(log&&qf){
- const sugg=["What is he building now?","What has he built with LLMs?","Which national projects?","Can he lead an AI project end to end?","How can I contact him?"];
- chips.innerHTML=sugg.map(s=>`<button type="button">${s}</button>`).join('');
- const lead=$('#lead');
- function add(q){const a=answer(q);const qd=document.createElement('div');qd.className='msg q';qd.textContent=q;const ad=document.createElement('div');ad.className='msg a';const b=document.createElement('b');b.textContent='AI · ';ad.append(b,a[1]+' ');if(a[2]){const l=document.createElement('a');l.href=a[2];l.textContent='More →';l.style.color='var(--y)';ad.append(l)}log.append(qd,ad);while(log.children.length>6)log.firstElementChild.remove();if(a[2]==='#contact'&&lead)lead.classList.add('on');log.scrollTop=log.scrollHeight}
- chips.addEventListener('click',e=>{const b=e.target.closest('button');if(b)add(b.textContent)});
- qf.addEventListener('submit',e=>{e.preventDefault();const i=$('#qin'),v=i.value.trim();if(v){add(v);i.value=''}});
- if(lead)lead.addEventListener('submit',e=>{e.preventDefault();const i=lead.querySelector('input'),v=i.value.trim();if(!okEmail(v)){i.focus();return}const btn=lead.querySelector('button');btn.disabled=true;ej().then(m=>m.send(EJ.svc,EJ.admin,{name:'Ask my AI visitor',email:v,phone:'',subject:'Lead from Ask my AI',message:'A visitor asked to be contacted from the Ask my AI chat.\n\nRecent chat:\n'+[...log.querySelectorAll('.msg.q')].map(x=>'- '+x.textContent).join('\n')})).then(()=>{lead.innerHTML='<span class="ok">Thanks. Ahmed will email you soon.</span>'}).catch(()=>{btn.disabled=false})});
-}
 // x of the page's circuit trunk (LTR coordinates): just outside the content column
 const trunkX=W=>W>=1100?Math.max(24,(W-1180)/2-34):W>=600?12:7;
 // Circuit-line hero: traces grow out of the logo badge on the ID card and fan out across the hero
@@ -136,9 +105,15 @@ const ro=new ResizeObserver(draw);ro.observe(svg);if(badge)badge.querySelector('
 // Live chat (Tawk.to): loaded after the first interaction or 6 s, so it never slows the first paint
 window.Tawk_API=window.Tawk_API||{};window.Tawk_LoadStart=new Date();
 Tawk_API.customStyle={zIndex:8,visibility:{desktop:{position:AR?'bl':'br',xOffset:18,yOffset:18},mobile:{position:AR?'bl':'br',xOffset:10,yOffset:10}}};
-let tk=null;function tawk(){if(tk)return tk;tk=new Promise(res=>{Tawk_API.onLoad=()=>res(Tawk_API);const sc=document.createElement('script');sc.async=true;sc.src='https://embed.tawk.to/6930acaf7d0bf3197dda1595/1jbj253ah';sc.charset='UTF-8';sc.setAttribute('crossorigin','*');document.head.appendChild(sc)});return tk}
+// Tawk's own bubble stays hidden; the site's themed button opens the chat window instead
+const fab=$('.chatfab');
+let tk=null;function tawk(){if(tk)return tk;tk=new Promise(res=>{
+ Tawk_API.onLoad=()=>{Tawk_API.hideWidget();res(Tawk_API)};
+ Tawk_API.onChatMinimized=()=>{Tawk_API.hideWidget();if(fab)fab.hidden=false};
+ Tawk_API.onUnreadCountChanged=n=>{if(fab)fab.dataset.unread=n>0?n:''};
+ const sc=document.createElement('script');sc.async=true;sc.src='https://embed.tawk.to/6930acaf7d0bf3197dda1595/1jbj253ah';sc.charset='UTF-8';sc.setAttribute('crossorigin','*');document.head.appendChild(sc)});return tk}
 ['pointerdown','keydown','scroll','touchstart'].forEach(ev=>addEventListener(ev,()=>tawk(),{once:true,passive:true}));setTimeout(tawk,6000);
-$$('[data-chat]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-busy','true');tawk().then(t=>{b.removeAttribute('aria-busy');t.maximize&&t.maximize()})}));
+$$('[data-chat]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();b.setAttribute('aria-busy','true');tawk().then(t=>{b.removeAttribute('aria-busy');t.showWidget();t.maximize();if(fab)fab.hidden=true})}));
 // YouTube: show a thumbnail and load the player only on click (keeps pages fast)
 $$('.yt[data-yt]').forEach(b=>b.addEventListener('click',()=>{const f=document.createElement('iframe');f.src=`https://www.youtube-nocookie.com/embed/${b.dataset.yt}?autoplay=1&rel=0`;f.allow='autoplay; encrypted-media; picture-in-picture';f.allowFullscreen=true;f.title=b.getAttribute('aria-label')||'Video';const d=document.createElement('div');d.className='yt';d.append(f);b.replaceWith(d)},{once:true}));
 })();

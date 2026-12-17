@@ -350,3 +350,19 @@ html[dir=rtl] .focus li{padding:3px 22px 3px 11px}html[dir=rtl] .focus li::befor
 .gsby img{width:56px;height:56px;border-radius:50%;object-fit:cover;object-position:top;flex:none}
 .gsby p{margin:0}
 @media (max-width:860px){.gsgrid,.gscmp,.gssteps{grid-template-columns:1fr}.gsstats{grid-template-columns:1fr 1fr}}
+/* themed launcher for the live chat (Tawk's own bubble is hidden) */
+.chatfab{position:fixed;inset-inline-end:18px;bottom:18px;z-index:9;display:inline-flex;align-items:center;gap:8px;font:500 15px/1 inherit;font-family:inherit;color:#fff;background:var(--ink);border:0;border-radius:999px;padding:13px 18px 13px 15px;cursor:pointer;box-shadow:0 12px 30px -12px rgba(22,24,27,.6)}
+.chatfab:hover{background:#000}
+.chatfab:after{content:"";position:absolute;top:-3px;inset-inline-end:-3px;width:12px;height:12px;border-radius:50%;background:var(--y);border:2px solid var(--bg)}
+.chatfab:not([data-unread]):after,.chatfab[data-unread=""]:after{display:none}
+.chatfab[hidden]{display:none}
+@media (max-width:600px){.chatfab{bottom:12px;inset-inline-end:12px;padding:12px}.chatfab span{display:none}}
+/* compact "more projects" list on the home page */
+.plist.mini{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px}
+.plist.mini li{border:0;border-bottom:1px solid var(--line);border-radius:0;background:none;padding:0;display:block;box-shadow:none}
+.plist.mini a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 14px;padding:14px 0;text-decoration:none}
+.plist.mini b{font-weight:600}
+.plist.mini span{grid-column:1;color:var(--mut);font-size:14.5px;line-height:1.5}
+.plist.mini small{grid-column:2;grid-row:1;color:var(--mut);font-size:12.5px;white-space:nowrap}
+.plist.mini a:hover b{text-decoration:underline}
+@media (max-width:760px){.plist.mini{grid-template-columns:1fr}}

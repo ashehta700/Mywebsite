@@ -342,6 +342,7 @@ def footer(lang="en"):
 <footer><span style="display:flex;gap:10px;align-items:center"><img src="/assets/img/logo-dark.png" alt="" width="22" height="24">© 2026 Ahmed Shehta · أحمد شحته</span>
 <span class="ficons">{social_icons()}<a href="{CV}">{'السيرة الذاتية' if ar else 'CV (PDF)'}</a></span>
 <span class="coord">{'جدة، المملكة العربية السعودية' if ar else 'Jeddah, Saudi Arabia'}</span></footer>
+<button class="chatfab" type="button" data-chat aria-label="{'محادثة مباشرة مع أحمد' if ar else 'Live chat with Ahmed'}"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" d="M4 5h16v11H9l-5 4z"/><circle cx="9" cy="10.5" r="1" fill="currentColor"/><circle cx="12" cy="10.5" r="1" fill="currentColor"/><circle cx="15" cy="10.5" r="1" fill="currentColor"/></svg><span>{'تحدّث معي' if ar else 'Chat with me'}</span></button>
 <script src="/assets/site.js?v={ASSET_V}" defer></script>
 </body>
 </html>
@@ -393,9 +394,29 @@ def link_btns(links):
     return "".join(f'<a href="{u}"{" target=\"_blank\" rel=\"noopener\"" if u.startswith("http") else ""}>{e(n)}</a>' for n, u in links)
 
 
-def other_list():
+ONE_LINE = {
+    "AI Teacher-Student Platform": "Adaptive learning paths with an AI tutor.",
+    "Street Object Detection & GeoMapping": "Doors, windows and buildings from 360° photos onto the map.",
+    "GIS Data Downloader v5.0": "7 open GIS layers for any area, in one click.",
+    "GhostShield v2.3 Pro": "Hides your chats from screen shares. Free.",
+    "Real Estate Price Prediction (Egypt)": "Apartment prices predicted from 5 listing sites.",
+    "Secure Reports Archive": "Bilingual report library with signed, expiring links.",
+    "Daily Tasks Survey Application": "Field survey tasks with live GPS on a map.",
+    "PostgreSQL Auto Backup Tool": "Scheduled PostgreSQL backups, no command line.",
+    "FastAPI Backend Platform": "Company website backend, Docker and CI/CD.",
+    "Pet Clinic Mobile App": "Mobile app for a veterinary clinic.",
+}
+
+
+def other_list(compact=False):
     rows = []
     for n, d, c, t, l, img in OTHER:
+        if compact:
+            short = ONE_LINE.get(n, d.split(". ")[0].rstrip(".") + ".")
+            go = l[0][1] if l else "/projects/"
+            ext = ' target="_blank" rel="noopener"' if go.startswith("http") else ""
+            rows.append(f'<li data-c="{c}"><a href="{go}"{ext}><b>{e(n)}</b><span>{e(short)}</span><small>{e(t)}</small></a></li>')
+            continue
         if img and img.startswith("yt:"):
             th = f'<img src="https://i.ytimg.com/vi/{img[3:]}/mqdefault.jpg" alt="" loading="lazy" width="320" height="180">'
         elif img:
@@ -462,7 +483,7 @@ def home():
    <div class="kick"><b></b>Now building an agentic ERP · open to AI projects</div>
    <h1>I build AI that <mark>runs real organisations.</mark></h1>
    <p class="lead"><strong>Ahmed Shehta</strong> is an AI Engineer and PMP-certified Technical Project Lead building agentic systems, Document AI and GeoAI for holding groups, enterprises and national-scale government projects. From the boardroom to the last employee.</p>
-   <div class="cta"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">Book a 30-min call</a><a class="btn" href="/projects/">See the work</a><a class="btn" href="#ask">Ask my AI</a></div>
+   <div class="cta"><a class="btn p" href="{CALENDLY}" target="_blank" rel="noopener">Book a 30-min call</a><a class="btn" href="/projects/">See the work</a><button class="btn" type="button" data-chat>Chat with me</button></div>
    {stats()}
    <ul class="focus" aria-label="Focus areas">{"".join(f"<li>{x}</li>" for x in ["Agentic ERP", "AI agents", "Document AI", "Arabic LLMs", "Private RAG", "Voice agents", "GeoAI", "AI delivery (PMP)"])}</ul>
   </div>
@@ -487,22 +508,8 @@ def home():
 
 <section class="band" id="all" style="padding-top:0"><div class="w">
  <div class="ahead"><h2>More projects</h2>{FILTERS}</div>
- <ul class="plist" id="plist">{other_list()}</ul>
-</div></section>
-
-<section class="band ask" id="ask"><div class="w agrid">
- <div>
-  <h2>Don't read my CV. <mark>Ask it.</mark></h2>
-  <p class="lead">Get instant answers about my projects, experience and services here, or open the live chat to message me directly. I reply as soon as I can.</p>
-  <div class="cta"><button class="btn p" type="button" data-chat>Chat with me live</button><a class="btn" href="{CALENDLY}" target="_blank" rel="noopener">Book a 30-min call</a></div>
- </div>
- <div class="console" role="region" aria-label="Ask my AI">
-  <div class="top"><i></i><i></i><i></i></div>
-  <div id="log" aria-live="polite"><div class="msg a"><b>AI ·</b> Hi, I answer questions about Ahmed Shehta's work. What would you like to know?</div></div>
-  <div class="chips" id="chips"></div>
-  <form class="inp" id="f"><input id="qin" placeholder="Ask anything about my work…" aria-label="Your question" autocomplete="off"><button aria-label="Send">→</button></form>
-  <form class="lead-cap" id="lead"><input type="email" placeholder="Your email" aria-label="Your email" autocomplete="email"><button>Contact me</button></form>
- </div>
+ <ul class="plist mini" id="plist">{other_list(True)}</ul>
+ <div class="cta" style="margin-top:22px;margin-bottom:0"><a class="btn" href="/projects/">All projects with details</a></div>
 </div></section>
 
 <section class="band svc" id="services"><div class="w">

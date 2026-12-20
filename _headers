@@ -8,6 +8,9 @@
   Cache-Control: public, max-age=86400
 /images/*
   Cache-Control: public, max-age=86400
+# Saved file name for the CV download
+/images/ahmed-shehta-cv.pdf
+  Content-Disposition: inline; filename="Ahmed-Shehta-Senior-AI-Engineer-CV.pdf"
 /ghostshield/*.mp4
   Cache-Control: public, max-age=2592000
 
